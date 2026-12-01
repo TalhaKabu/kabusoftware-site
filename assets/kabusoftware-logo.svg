@@ -1,39 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#181F29"/>
-      <stop offset="100%" stop-color="#090C10"/>
+    <linearGradient id="baseBg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11181F"/>
+      <stop offset="55%" stop-color="#090D11"/>
+      <stop offset="100%" stop-color="#040608"/>
     </linearGradient>
-    <linearGradient id="rimGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.65"/>
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 16) rotate(90) scale(76 90)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderRim" x1="8" y1="4" x2="120" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.6"/>
     </linearGradient>
-    <linearGradient id="kGrad" x1="36" y1="28" x2="96" y2="100" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6EE7B7"/>
-      <stop offset="48%" stop-color="#10B981"/>
+    <linearGradient id="pillarGrad" x1="34" y1="26" x2="54" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="35%" stop-color="#34D399"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="56" y1="64" x2="96" y2="100" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
+    <linearGradient id="upperWing" x1="56" y1="26" x2="98" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="lowerWing" x1="56" y1="58" x2="98" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
       <stop offset="100%" stop-color="#047857"/>
     </linearGradient>
   </defs>
 
-  <!-- Obsidian squircle base -->
-  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)"/>
-  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="27.25" stroke="url(#rimGrad)" stroke-width="1.5"/>
+  <!-- Deep obsidian container -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#baseBg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#topGlow)"/>
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="27.25" stroke="url(#borderRim)" stroke-width="1.5"/>
 
-  <!-- Subtle corner code/tech notch -->
-  <path d="M24 22H36M24 22V34" stroke="#10B981" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Subtle inner geometric frame -->
+  <rect x="13" y="13" width="102" height="102" rx="20" stroke="#10B981" stroke-opacity="0.12" stroke-width="1"/>
 
-  <!-- Sharp geometric K monogram -->
-  <!-- Left vertical pillar -->
-  <path d="M36 30C36 28.8954 36.8954 28 38 28H49C50.1046 28 51 28.8954 51 30V98C51 99.1046 50.1046 100 49 100H38C36.8954 100 36 99.1046 36 98V30Z" fill="url(#kGrad)"/>
+  <!-- Precision architectural K emblem -->
+  <!-- Vertical stem with chamfered top-right & bottom-right -->
+  <path d="M35 30C35 28.3431 36.3431 27 38 27H49C50.6569 27 52 28.3431 52 30V98C52 99.6569 50.6569 101 49 101H38C36.3431 101 35 99.6569 35 98V30Z" fill="url(#pillarGrad)"/>
 
-  <!-- Upper diagonal wing -->
-  <path d="M55 62L81.5 29.5C82.4 28.4 83.7 28 85.1 28H96.5C98.2 28 99.1 30 98 31.3L69.5 64L55 62Z" fill="url(#kGrad)"/>
+  <!-- Lower wing (behind fold) -->
+  <path d="M56 64L70.5 57.5L97.8 96.4C99.1 98.2 97.8 101 95.5 101H81.8C80.1 101 78.5 100.2 77.6 98.8L56 64Z" fill="url(#lowerWing)"/>
 
-  <!-- Lower diagonal wing -->
-  <path d="M55 62L69.5 60.5L98.5 96.7C99.6 98 98.7 100 97 100H85.2C83.8 100 82.5 99.4 81.6 98.3L55 62Z" fill="url(#accentGrad)"/>
+  <!-- Upper wing (crisp bevel overlap) -->
+  <path d="M56 64L77.6 29.2C78.5 27.8 80.1 27 81.8 27H95.5C97.8 27 99.1 29.8 97.8 31.6L70.5 68.5L56 64Z" fill="url(#upperWing)"/>
+
+  <!-- Precision emerald prism diamond accent at vertex -->
+  <path d="M56 64L63.5 58.5L70.5 64L63.5 69.5L56 64Z" fill="#A7F3D0" fill-opacity="0.85"/>
 </svg>

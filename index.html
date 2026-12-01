@@ -36,161 +36,257 @@
   </header>
 
   <main class="container">
-    <section class="hero">
+    <section class="hero hero-home">
       <div class="hero-studio">
         <div>
           <div data-i18n="tr">
-            <span class="eyebrow">Bağımsız Yazılım Stüdyosu &bull; Bursa, Türkiye</span>
-            <h1>KabuSoftware</h1>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Bağımsız Mobil Stüdyo &bull; Bursa, Türkiye
+            </span>
+            <h1 class="hero-title-gradient">KabuSoftware</h1>
             <p class="lead">
-              Gizliliğe saygılı, sade ve güvenilir mobil uygulamalar geliştiren bağımsız yazılım stüdyosu.
-              Tüm uygulamalarımızın gizlilik politikalarına, kullanım koşullarına ve destek sayfalarına buradan ulaşabilirsiniz.
+              Gizliliğe saygılı, reklamsız ve cihaz odaklı mobil uygulamalar geliştiren bağımsız yazılım stüdyosu.
+              Uygulamalarımıza, şeffaf gizlilik politikalarına ve doğrudan geliştirici desteğine buradan ulaşabilirsiniz.
             </p>
-            <div class="badges">
-              <span class="badge badge-trust">Gizlilik Öncelikli</span>
-              <span class="badge">Şeffaf Politikalar</span>
-              <span class="badge">Doğrudan Geliştirici Desteği</span>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="#apps">Uygulamaları İncele &darr;</a>
+              <a class="btn" href="./support/">Destek Merkezi</a>
             </div>
           </div>
           <div data-i18n="en">
-            <span class="eyebrow">Independent Software Studio &bull; Bursa, Türkiye</span>
-            <h1>KabuSoftware</h1>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Independent Mobile Studio &bull; Bursa, Türkiye
+            </span>
+            <h1 class="hero-title-gradient">KabuSoftware</h1>
             <p class="lead">
-              An independent mobile software studio building privacy-respecting, clean, and reliable applications.
-              Access privacy policies, terms of use, and support resources for all KabuSoftware apps in one place.
+              An independent software studio crafting privacy-first, ad-free, and on-device mobile applications.
+              Explore our apps, transparent legal policies, and direct developer support in one place.
             </p>
-            <div class="badges">
-              <span class="badge badge-trust">Privacy-First</span>
-              <span class="badge">Transparent Policies</span>
-              <span class="badge">Direct Developer Support</span>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="#apps">Explore Apps &darr;</a>
+              <a class="btn" href="./support/">Support Center</a>
             </div>
           </div>
         </div>
-        <img class="hero-studio-mark" src="./assets/kabusoftware-logo.svg" alt="KabuSoftware logo" width="88" height="88">
+        <div class="hero-emblem-wrap" aria-hidden="true">
+          <img class="hero-studio-mark" src="./assets/kabusoftware-logo.svg" alt="" width="108" height="108">
+        </div>
       </div>
     </section>
 
-    <h2 class="section-title">
-      <span data-i18n="tr">Uygulamalarımız</span>
-      <span data-i18n="en">Our Applications</span>
-    </h2>
-
-    <article class="card app-card">
-      <div class="hero-app">
-        <img class="app-icon" src="./assets/sunnio-icon.png" alt="Sunnio app icon" width="72" height="72">
-        <div style="flex: 1; min-width: 0;">
+    <section class="pillars-grid" aria-label="Studio principles">
+      <div class="pillar-card">
+        <span class="pillar-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <div>
           <div data-i18n="tr">
-            <div class="app-card-header">
-              <h2>Sunnio</h2>
-              <code>com.kabusoftware.sunnio</code>
+            <h3>%0 Takip &amp; Analitik</h3>
+            <p>Reklam ağı, davranış takibi veya üçüncü taraf analitik SDK'sı kullanmıyoruz.</p>
+          </div>
+          <div data-i18n="en">
+            <h3>Zero Trackers</h3>
+            <p>No ad networks, behavioral tracking, or third-party analytics SDKs ever.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <span class="pillar-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </span>
+        <div>
+          <div data-i18n="tr">
+            <h3>Cihaz İçi Öncelikli</h3>
+            <p>Verileriniz harici sunucular yerine doğrudan kendi cihazınızda işlenir ve saklanır.</p>
+          </div>
+          <div data-i18n="en">
+            <h3>On-Device First</h3>
+            <p>Your personal data stays on your own device rather than remote servers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <span class="pillar-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </span>
+        <div>
+          <div data-i18n="tr">
+            <h3>Doğrudan Destek</h3>
+            <p>Otomatik botlar yerine doğrudan geliştiriciden hızlı ve net destek alın.</p>
+          </div>
+          <div data-i18n="en">
+            <h3>Direct Support</h3>
+            <p>Fast, personal assistance straight from the developer — never automated bots.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-header" id="apps">
+      <div>
+        <span class="section-kicker">
+          <span data-i18n="tr">Ürünler</span>
+          <span data-i18n="en">Products</span>
+        </span>
+        <h2 class="section-title">
+          <span data-i18n="tr">Uygulamalarımız</span>
+          <span data-i18n="en">Our Applications</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="apps-grid">
+      <article class="bento-app">
+        <div>
+          <div class="bento-app-top">
+            <img class="app-icon" src="./assets/sunnio-icon.png" alt="Sunnio app icon" width="68" height="68">
+            <div class="bento-app-meta">
+              <div class="bento-app-title-row">
+                <h2>Sunnio</h2>
+                <span class="app-tag">
+                  <span data-i18n="tr">Ebeveyn Kontrolü</span>
+                  <span data-i18n="en">Parental Control</span>
+                </span>
+              </div>
+              <code class="bento-app-pkg">com.kabusoftware.sunnio</code>
             </div>
-            <p class="lead" style="font-size: 0.97rem;">
-              Ebeveyn kontrollü, çocuklara yönelik güvenli ve uygulama içi reklamsız video oynatıcı.
+          </div>
+
+          <div data-i18n="tr">
+            <p class="bento-app-desc">
+              Ebeveynlerin seçtiği yerel cihaz videoları ve onaylı bağlantılar için çocuklara özel, reklamsız ve PIN korumalı güvenli video oynatıcı.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Uygulama İçi Reklamsız</span>
               <span class="badge badge-trust">Takip SDK'sı Yok</span>
-              <span class="badge badge-primary">Ebeveyn Kontrolü</span>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="./sunnio/">Uygulama Merkezi</a>
-              <a class="btn" href="./sunnio/privacy/">Gizlilik Politikası</a>
-              <a class="btn" href="./sunnio/terms/">Kullanım Koşulları</a>
-              <a class="btn" href="./sunnio/support/">Destek &amp; SSS</a>
+              <span class="badge">PIN &amp; Biyometrik Kilit</span>
             </div>
           </div>
+
           <div data-i18n="en">
-            <div class="app-card-header">
-              <h2>Sunnio</h2>
-              <code>com.kabusoftware.sunnio</code>
-            </div>
-            <p class="lead" style="font-size: 0.97rem;">
-              A parent-managed, safe video player for kids with zero in-app ads and zero tracking SDKs.
+            <p class="bento-app-desc">
+              A parent-managed, PIN-protected video player for kids featuring selected local videos and approved links with zero in-app ads.
             </p>
             <div class="badges">
-              <span class="badge badge-trust">Ad-Free App</span>
-              <span class="badge badge-trust">Zero Trackers</span>
-              <span class="badge badge-primary">Parental Controls</span>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="./sunnio/">App Hub</a>
-              <a class="btn" href="./sunnio/privacy/">Privacy Policy</a>
-              <a class="btn" href="./sunnio/terms/">Terms of Use</a>
-              <a class="btn" href="./sunnio/support/">Support &amp; FAQ</a>
+              <span class="badge badge-trust">Zero In-App Ads</span>
+              <span class="badge badge-trust">No Trackers</span>
+              <span class="badge">PIN &amp; Biometric Lock</span>
             </div>
           </div>
         </div>
-      </div>
-    </article>
 
-    <article class="card app-card">
-      <div class="hero-app">
-        <img class="app-icon" src="./assets/isra-icon.png" alt="Isra app icon" width="72" height="72">
-        <div style="flex: 1; min-width: 0;">
-          <div data-i18n="tr">
-            <div class="app-card-header">
-              <h2>İsra</h2>
-              <code>com.talhakabu.prayertimes</code>
+        <div class="bento-app-footer">
+          <a class="btn btn-primary" href="./sunnio/">
+            <span data-i18n="tr">Uygulama Merkezi &rarr;</span>
+            <span data-i18n="en">App Hub &rarr;</span>
+          </a>
+          <div class="quick-links">
+            <a href="./sunnio/privacy/">
+              <span data-i18n="tr">Gizlilik</span>
+              <span data-i18n="en">Privacy</span>
+            </a>
+            <a href="./sunnio/terms/">
+              <span data-i18n="tr">Koşullar</span>
+              <span data-i18n="en">Terms</span>
+            </a>
+            <a href="./sunnio/support/">
+              <span data-i18n="tr">Destek</span>
+              <span data-i18n="en">Support</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bento-app">
+        <div>
+          <div class="bento-app-top">
+            <img class="app-icon" src="./assets/isra-icon.png" alt="Isra app icon" width="68" height="68">
+            <div class="bento-app-meta">
+              <div class="bento-app-title-row">
+                <h2>
+                  <span data-i18n="tr">İsra</span>
+                  <span data-i18n="en">Isra</span>
+                </h2>
+                <span class="app-tag">
+                  <span data-i18n="tr">İbadet Rehberi</span>
+                  <span data-i18n="en">Worship Utility</span>
+                </span>
+              </div>
+              <code class="bento-app-pkg">com.talhakabu.prayertimes</code>
             </div>
-            <p class="lead" style="font-size: 0.97rem;">
-              Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu yalnızca cihazınızda işleyen reklamsız ibadet rehberi.
+          </div>
+
+          <div data-i18n="tr">
+            <p class="bento-app-desc">
+              Çevrimdışı namaz vakitleri, Mushaf düzeninde Kur'an-ı Kerim, Hatim/Cüz takibi, Hadis arşivi, ana ekran widget'ları ve Kıble pusulası.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Ücretsiz &amp; Reklamsız</span>
               <span class="badge badge-trust">Takip SDK'sı Yok</span>
-              <span class="badge badge-primary">Çevrimdışı</span>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="./isra/">Uygulama Merkezi</a>
-              <a class="btn" href="./isra/privacy/">Gizlilik Politikası</a>
-              <a class="btn" href="./isra/terms/">Kullanım Koşulları</a>
-              <a class="btn" href="./isra/support/">Destek &amp; SSS</a>
+              <span class="badge">Çevrimdışı Hesaplama</span>
             </div>
           </div>
+
           <div data-i18n="en">
-            <div class="app-card-header">
-              <h2>Isra</h2>
-              <code>com.talhakabu.prayertimes</code>
-            </div>
-            <p class="lead" style="font-size: 0.97rem;">
-              Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An ad-free worship companion processing your location strictly on-device.
+            <p class="bento-app-desc">
+              Offline astronomical prayer times, Mushaf-style Quran reader with Hatim/Juz tracking, offline Hadiths, home screen widgets, and Qibla compass.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Free &amp; Ad-Free</span>
-              <span class="badge badge-trust">Zero Trackers</span>
-              <span class="badge badge-primary">Offline-First</span>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="./isra/">App Hub</a>
-              <a class="btn" href="./isra/privacy/">Privacy Policy</a>
-              <a class="btn" href="./isra/terms/">Terms of Use</a>
-              <a class="btn" href="./isra/support/">Support &amp; FAQ</a>
+              <span class="badge badge-trust">No Trackers</span>
+              <span class="badge">Offline-First</span>
             </div>
           </div>
         </div>
-      </div>
-    </article>
 
-    <section class="card" style="background: var(--surface-soft);">
-      <div data-i18n="tr">
-        <h2>Genel Destek ve İletişim</h2>
-        <p>
-          Herhangi bir KabuSoftware uygulaması, gizlilik talebi veya abonelik sorusu için doğrudan bizimle iletişime geçebilirsiniz.
-        </p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="./support/">Destek Sayfasına Git</a>
-          <a class="btn" href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a>
+        <div class="bento-app-footer">
+          <a class="btn btn-primary" href="./isra/">
+            <span data-i18n="tr">Uygulama Merkezi &rarr;</span>
+            <span data-i18n="en">App Hub &rarr;</span>
+          </a>
+          <div class="quick-links">
+            <a href="./isra/privacy/">
+              <span data-i18n="tr">Gizlilik</span>
+              <span data-i18n="en">Privacy</span>
+            </a>
+            <a href="./isra/terms/">
+              <span data-i18n="tr">Koşullar</span>
+              <span data-i18n="en">Terms</span>
+            </a>
+            <a href="./isra/support/">
+              <span data-i18n="tr">Destek</span>
+              <span data-i18n="en">Support</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="support-banner">
+      <div class="support-banner-copy">
+        <div data-i18n="tr">
+          <h2>Genel Destek ve İletişim</h2>
+          <p>
+            Herhangi bir KabuSoftware uygulaması, gizlilik talebi veya geri bildiriminiz için doğrudan geliştiriciyle iletişime geçebilirsiniz.
+          </p>
+        </div>
+        <div data-i18n="en">
+          <h2>General Support &amp; Contact</h2>
+          <p>
+            Reach out directly to the developer for questions about any KabuSoftware app, privacy inquiries, or feedback.
+          </p>
         </div>
       </div>
-      <div data-i18n="en">
-        <h2>General Support &amp; Contact</h2>
-        <p>
-          Reach out directly for questions about any KabuSoftware app, privacy inquiries, or subscription assistance.
-        </p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="./support/">Go to Support Page</a>
-          <a class="btn" href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a>
-        </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="./support/">
+          <span data-i18n="tr">Destek Sayfası</span>
+          <span data-i18n="en">Support Page</span>
+        </a>
+        <a class="btn" href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a>
       </div>
     </section>
   </main>
