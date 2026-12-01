@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KabuSoftware — Uygulamalar, Gizlilik ve Destek</title>
   <meta name="description" content="KabuSoftware resmi uygulama merkezi: Sunnio ve İsra gizlilik politikaları, kullanım koşulları ve kullanıcı desteği.">
-  <link rel="icon" type="image/png" href="./assets/sunnio-icon.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23EA6C2A'/%3E%3Cstop offset='100%25' stop-color='%23F5A623'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='central' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='800' font-size='34'%3EK%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="./assets/style.css">
   <script src="./assets/lang.js"></script>
 </head>
@@ -38,6 +38,7 @@
   <main class="container">
     <section class="hero">
       <div data-i18n="tr">
+        <span class="eyebrow">Bağımsız Yazılım Stüdyosu &bull; Bursa, Türkiye</span>
         <h1>KabuSoftware</h1>
         <p class="lead">
           Gizliliğe saygılı, sade ve güvenilir mobil uygulamalar geliştiren bağımsız yazılım stüdyosu.
@@ -50,6 +51,7 @@
         </div>
       </div>
       <div data-i18n="en">
+        <span class="eyebrow">Independent Software Studio &bull; Bursa, Türkiye</span>
         <h1>KabuSoftware</h1>
         <p class="lead">
           An independent mobile software studio building privacy-respecting, clean, and reliable applications.
@@ -68,15 +70,17 @@
       <span data-i18n="en">Our Applications</span>
     </h2>
 
-    <article class="card">
+    <article class="card app-card">
       <div class="hero-app">
-        <img class="app-icon" src="./assets/sunnio-icon.png" alt="Sunnio app icon" width="68" height="68">
-        <div>
+        <img class="app-icon" src="./assets/sunnio-icon.png" alt="Sunnio app icon" width="72" height="72">
+        <div style="flex: 1; min-width: 0;">
           <div data-i18n="tr">
-            <h2>Sunnio</h2>
-            <p class="lead" style="font-size: 0.98rem;">
-              Ebeveyn kontrollü, çocuklara yönelik güvenli ve uygulama içi reklamsız video oynatıcı.
+            <div class="app-card-header">
+              <h2>Sunnio</h2>
               <code>com.kabusoftware.sunnio</code>
+            </div>
+            <p class="lead" style="font-size: 0.97rem;">
+              Ebeveyn kontrollü, çocuklara yönelik güvenli ve uygulama içi reklamsız video oynatıcı.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Uygulama İçi Reklamsız</span>
@@ -91,10 +95,12 @@
             </div>
           </div>
           <div data-i18n="en">
-            <h2>Sunnio</h2>
-            <p class="lead" style="font-size: 0.98rem;">
-              A parent-managed, safe video player for kids with zero in-app ads and zero tracking SDKs.
+            <div class="app-card-header">
+              <h2>Sunnio</h2>
               <code>com.kabusoftware.sunnio</code>
+            </div>
+            <p class="lead" style="font-size: 0.97rem;">
+              A parent-managed, safe video player for kids with zero in-app ads and zero tracking SDKs.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Ad-Free App</span>
@@ -112,15 +118,17 @@
       </div>
     </article>
 
-    <article class="card">
+    <article class="card app-card">
       <div class="hero-app">
-        <img class="app-icon" src="./assets/isra-icon.png" alt="Isra app icon" width="68" height="68">
-        <div>
+        <img class="app-icon" src="./assets/isra-icon.png" alt="Isra app icon" width="72" height="72">
+        <div style="flex: 1; min-width: 0;">
           <div data-i18n="tr">
-            <h2>İsra</h2>
-            <p class="lead" style="font-size: 0.98rem;">
-              Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu yalnızca cihazınızda işleyen reklamsız ibadet rehberi.
+            <div class="app-card-header">
+              <h2>İsra</h2>
               <code>com.talhakabu.prayertimes</code>
+            </div>
+            <p class="lead" style="font-size: 0.97rem;">
+              Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu yalnızca cihazınızda işleyen reklamsız ibadet rehberi.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Ücretsiz &amp; Reklamsız</span>
@@ -135,10 +143,12 @@
             </div>
           </div>
           <div data-i18n="en">
-            <h2>Isra</h2>
-            <p class="lead" style="font-size: 0.98rem;">
-              Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An ad-free worship companion processing your location strictly on-device.
+            <div class="app-card-header">
+              <h2>Isra</h2>
               <code>com.talhakabu.prayertimes</code>
+            </div>
+            <p class="lead" style="font-size: 0.97rem;">
+              Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An ad-free worship companion processing your location strictly on-device.
             </p>
             <div class="badges">
               <span class="badge badge-trust">Free &amp; Ad-Free</span>
