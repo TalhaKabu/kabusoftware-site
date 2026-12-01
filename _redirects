@@ -1,2 +1,4 @@
-/prayer-times /revak/ 301
-/prayer-times/* /revak/:splat 301
+/revak /isra/ 301
+/revak/* /isra/:splat 301
+/prayer-times /isra/ 301
+/prayer-times/* /isra/:splat 301

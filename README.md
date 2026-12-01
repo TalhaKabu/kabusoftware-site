@@ -1,6 +1,6 @@
 # KabuSoftware Web Sitesi
 
-**KabuSoftware** ve uygulamaları (**Sunnio**, **Revak** vb.) için hazırlanmış bağımsız, sıfır bağımlılıklı statik web sitesi deposu (`C:\Users\talhakabu\source\repos\kabusoftware-site`).
+**KabuSoftware** ve uygulamaları (**Sunnio**, **İsra** vb.) için hazırlanmış bağımsız, sıfır bağımlılıklı statik web sitesi deposu (`C:\Users\talhakabu\source\repos\kabusoftware-site`).
 
 - **Canlı Adres (Cloudflare Pages):** `https://kabusoftware.pages.dev/`
 - **GitHub Deposu:** `https://github.com/TalhaKabu/kabusoftware-site.git`
@@ -15,10 +15,10 @@
 - **Sunnio Gizlilik Politikası (Privacy Policy URL):** `https://kabusoftware.pages.dev/sunnio/privacy/`
 - **Sunnio Kullanım Koşulları (Terms of Use / EULA URL):** `https://kabusoftware.pages.dev/sunnio/terms/`
 - **Sunnio Destek Sayfası (Support URL):** `https://kabusoftware.pages.dev/sunnio/support/`
-- **Revak Uygulama Merkezi:** `https://kabusoftware.pages.dev/revak/`
-- **Revak Gizlilik Politikası (Privacy Policy URL):** `https://kabusoftware.pages.dev/revak/privacy/`
-- **Revak Kullanım Koşulları (Terms of Use URL):** `https://kabusoftware.pages.dev/revak/terms/`
-- **Revak Destek Sayfası (Support URL):** `https://kabusoftware.pages.dev/revak/support/`
+- **İsra Uygulama Merkezi:** `https://kabusoftware.pages.dev/isra/`
+- **İsra Gizlilik Politikası (Privacy Policy URL):** `https://kabusoftware.pages.dev/isra/privacy/`
+- **İsra Kullanım Koşulları (Terms of Use URL):** `https://kabusoftware.pages.dev/isra/terms/`
+- **İsra Destek Sayfası (Support URL):** `https://kabusoftware.pages.dev/isra/support/`
 
 ---
 
