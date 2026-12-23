@@ -4,6 +4,10 @@
   margin-top: 16px;
 }
 
+.btn-playstore svg {
+  flex-shrink: 0;
+}
+
 .media-lang-note {
   display: inline-flex;
   align-items: center;
