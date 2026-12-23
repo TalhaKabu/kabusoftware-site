@@ -348,6 +348,7 @@
 }
 
 .guide-tabs {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 7px;
@@ -389,6 +390,7 @@
 }
 
 .guide-track {
+  position: relative;
   display: flex;
   gap: 18px;
   overflow-x: auto;

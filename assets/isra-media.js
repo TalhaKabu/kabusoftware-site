@@ -82,6 +82,7 @@
 
   function initGuideCarousel() {
     var track = document.getElementById("guide-track");
+    var tabsContainer = document.querySelector(".guide-tabs");
     var tabs = Array.prototype.slice.call(document.querySelectorAll(".guide-tab"));
     var slides = Array.prototype.slice.call(document.querySelectorAll(".guide-slide"));
     var prevBtn = document.getElementById("guide-prev");
@@ -91,13 +92,26 @@
 
     var activeIndex = 0;
 
-    function setActive(index) {
+    function scrollTabHorizontally(tab) {
+      if (!tabsContainer || !tab) return;
+      var tabLeft = tab.offsetLeft;
+      var tabRight = tabLeft + tab.offsetWidth;
+      var viewLeft = tabsContainer.scrollLeft;
+      var viewRight = viewLeft + tabsContainer.clientWidth;
+      if (tabLeft < viewLeft) {
+        tabsContainer.scrollTo({ left: Math.max(0, tabLeft - 8), behavior: "smooth" });
+      } else if (tabRight > viewRight) {
+        tabsContainer.scrollTo({ left: tabRight - tabsContainer.clientWidth + 8, behavior: "smooth" });
+      }
+    }
+
+    function setActive(index, syncTabScroll) {
       activeIndex = Math.max(0, Math.min(slides.length - 1, index));
       for (var i = 0; i < tabs.length; i++) {
         var selected = i === activeIndex;
         tabs[i].setAttribute("aria-selected", selected ? "true" : "false");
-        if (selected && tabs[i].scrollIntoView) {
-          tabs[i].scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+        if (selected && syncTabScroll) {
+          scrollTabHorizontally(tabs[i]);
         }
       }
       if (counter) {
@@ -112,7 +126,7 @@
       var target = slides[clamped];
       if (!target) return;
       track.scrollTo({ left: target.offsetLeft, behavior: "smooth" });
-      setActive(clamped);
+      setActive(clamped, true);
     }
 
     tabs.forEach(function (tab, index) {
@@ -148,11 +162,11 @@
             closest = i;
           }
         }
-        setActive(closest);
+        setActive(closest, true);
       }, 60);
     }, { passive: true });
 
-    setActive(0);
+    setActive(0, false);
   }
 
   function initLightbox() {
