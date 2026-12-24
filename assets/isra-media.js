@@ -3,55 +3,28 @@
     return document.documentElement.dataset.lang === "en" ? "en" : "tr";
   }
 
-  function extractYoutubeId(input) {
-    if (!input) return "";
-    var raw = String(input).trim();
-    if (!raw) return "";
-    if (/^[A-Za-z0-9_-]{11}$/.test(raw)) return raw;
-    try {
-      var url = new URL(raw);
-      if (url.hostname.indexOf("youtu.be") !== -1) {
-        return url.pathname.replace("/", "").slice(0, 11);
-      }
-      if (url.pathname.indexOf("/shorts/") === 0) {
-        return url.pathname.split("/")[2] || "";
-      }
-      if (url.pathname.indexOf("/embed/") === 0) {
-        return url.pathname.split("/")[2] || "";
-      }
-      return url.searchParams.get("v") || "";
-    } catch (_) {
-      return "";
-    }
-  }
-
   function initPromoPlayer() {
     var shell = document.getElementById("isra-promo-player");
     if (!shell) return;
-    var videoId = extractYoutubeId(shell.getAttribute("data-youtube-id"));
+    var video = document.getElementById("isra-promo-video");
+    var overlay = shell.querySelector("[data-promo-overlay]");
     var playBtn = shell.querySelector("[data-promo-play]");
-    var screen = shell.querySelector(".phone-screen");
-    var placeholderText = shell.querySelector("[data-promo-status]");
-    if (!playBtn || !screen) return;
+    if (!video || !overlay || !playBtn) return;
 
-    if (!videoId) {
-      playBtn.classList.add("is-placeholder");
-      playBtn.setAttribute("aria-disabled", "true");
-      return;
+    function startPlayback() {
+      overlay.hidden = true;
+      var playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === "function") {
+        playPromise.catch(function () {});
+      }
     }
 
-    if (placeholderText) {
-      placeholderText.textContent = currentLang() === "en" ? "Watch Promo (0:28)" : "Tanıtımı İzle (0:28)";
-    }
-
-    playBtn.addEventListener("click", function () {
-      var iframe = document.createElement("iframe");
-      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId) + "?rel=0&autoplay=1";
-      iframe.title = "Isra Promo Video";
-      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
-      iframe.allowFullscreen = true;
-      screen.innerHTML = "";
-      screen.appendChild(iframe);
+    playBtn.addEventListener("click", startPlayback);
+    overlay.addEventListener("click", function (event) {
+      if (event.target === overlay) startPlayback();
+    });
+    video.addEventListener("play", function () {
+      overlay.hidden = true;
     });
   }
 

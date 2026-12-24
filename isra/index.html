@@ -113,23 +113,20 @@
       </div>
 
       <div class="promo-showcase">
-        <!-- YouTube linki hazır olduğunda data-youtube-id="..." içine Video ID veya Shorts/Watch URL yapıştırın -->
-        <div class="promo-player-shell" id="isra-promo-player" data-youtube-id="">
+        <div class="promo-player-shell" id="isra-promo-player">
           <div class="phone-frame">
             <div class="phone-screen">
-              <img src="../assets/isra/promo-poster-tr.webp" alt="İsra tanıtım videosu önizlemesi" loading="eager" decoding="async">
-              <div class="promo-overlay">
-                <button type="button" class="promo-play-btn" data-promo-play aria-label="Play promo video">
+              <video id="isra-promo-video" controls playsinline preload="metadata" poster="../assets/isra/promo-poster-tr.webp">
+                <source src="../assets/isra/isra-promo-tr.mp4" type="video/mp4">
+              </video>
+              <div class="promo-overlay" data-promo-overlay>
+                <button type="button" class="promo-play-btn" data-promo-play aria-label="Tanıtım videosunu oynat">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7,5 20,12 7,19"/></svg>
                 </button>
                 <span class="promo-status-pill" data-promo-status>
-                  <span data-i18n="tr">YouTube Tanıtım Alanı</span>
-                  <span data-i18n="en">YouTube Embed Ready</span>
+                  <span data-i18n="tr">Tanıtımı İzle (0:30)</span>
+                  <span data-i18n="en">Watch Promo (0:30)</span>
                 </span>
-                <p class="promo-overlay-caption">
-                  <span data-i18n="tr">9:16 tanıtım videosu bağlantısı eklendiğinde burada oynatılır.</span>
-                  <span data-i18n="en">9:16 promo video plays directly here once the YouTube link is added.</span>
-                </p>
               </div>
             </div>
           </div>
@@ -137,7 +134,7 @@
 
         <div class="promo-copy">
           <div data-i18n="tr">
-            <span class="section-kicker">28 Saniyede İsra</span>
+            <span class="section-kicker">30 Saniyede İsra</span>
             <h2>Günlük İbadetinize Sade ve Huzurlu Bir Rehber</h2>
             <p class="lead">
               İsra; namaz vakitlerini canlı yörünge sayacıyla takip etmenizi, Mushaf düzeninde Kur'an okuyup kelime takibiyle dinlemenizi, sahih hadislere ve kıble pusulasına reklamsız erişmenizi sağlar.
@@ -167,7 +164,7 @@
           </div>
 
           <div data-i18n="en">
-            <span class="section-kicker">Isra in 28 Seconds</span>
+            <span class="section-kicker">Isra in 30 Seconds</span>
             <h2>A Calm, Ad-Free Companion for Daily Worship</h2>
             <p class="lead">
               Track prayer times with a live orbital countdown, read and listen to the Quran with word-level follow-along and tafsir, explore authentic hadiths, and locate the Qibla or nearby mosques — all offline-ready.
