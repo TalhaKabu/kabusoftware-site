@@ -407,13 +407,29 @@ p:last-child {
 
 .hero-app {
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
+  align-items: center;
+  gap: 18px;
 }
 
 .hero-app > div {
   flex: 1;
   min-width: 0;
+}
+
+.hero-app-stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-app-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.hero-app-head h1 {
+  margin: 0;
 }
 
 /* App-Specific Symmetrical Parameters Grid */
@@ -791,13 +807,15 @@ p:last-child {
   width: 100%;
 }
 
-.hero-app .store-buttons {
+.hero-app .store-buttons,
+.hero-app-stack .store-buttons {
   max-width: 480px;
   margin-top: 18px;
   padding-top: 0;
 }
 
-.hero-app .isra-quick-nav {
+.hero-app .isra-quick-nav,
+.hero-app-stack .isra-quick-nav {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
@@ -805,7 +823,8 @@ p:last-child {
   margin-top: 12px;
 }
 
-.hero-app .isra-quick-nav .btn {
+.hero-app .isra-quick-nav .btn,
+.hero-app-stack .isra-quick-nav .btn {
   width: 100%;
   padding: 9px 10px;
   font-size: 0.85rem;
@@ -1758,12 +1777,22 @@ code {
   }
 
   .hero-app {
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
     gap: 14px;
   }
 
+  .hero-app .app-icon,
+  .hero-app-head .app-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+  }
+
   .hero-app .store-buttons,
-  .hero-app .isra-quick-nav {
+  .hero-app .isra-quick-nav,
+  .hero-app-stack .store-buttons,
+  .hero-app-stack .isra-quick-nav {
     max-width: 100%;
   }
 
@@ -1843,6 +1872,7 @@ code {
 @media (max-width: 560px) {
   .store-buttons,
   .hero-app .isra-quick-nav,
+  .hero-app-stack .isra-quick-nav,
   .card-actions-stack {
     grid-template-columns: 1fr;
     gap: 10px;
