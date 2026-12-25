@@ -1,1131 +1,2755 @@
 <!doctype html>
-<html lang="tr" data-title-tr="İsra — KabuSoftware" data-title-en="Isra — KabuSoftware">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>İsra — KabuSoftware</title>
-  <meta name="description" content="İsra by KabuSoftware: Namaz Vakti, Kur'an-ı Kerim, Hadis, Kıble, Yakındaki Camiler ve Esmaül Hüsna — Ekran görüntüleri, tanıtım videosu ve kullanım rehberi.">
-  <link rel="icon" type="image/png" href="../assets/isra-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="stylesheet" href="../assets/isra.css">
-  <script src="../assets/lang.js"></script>
-  <script src="../assets/site.js" defer></script>
-  <script src="../assets/isra-media.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="../">
-        <img class="brand-logo" src="../assets/kabusoftware-logo.png" alt="KabuSoftware logo" width="34" height="34">
-        <span>KabuSoftware</span>
-      </a>
-      <div class="header-right">
-        <nav class="site-nav" aria-label="Primary">
-          <a href="../">
-            <span data-i18n="tr">Uygulamalar</span>
-            <span data-i18n="en">Apps</span>
-          </a>
-          <a href="../support/">
-            <span data-i18n="tr">Destek</span>
-            <span data-i18n="en">Support</span>
-          </a>
-        </nav>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="false">TR</button>
-          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../">KabuSoftware</a>
-      <span class="breadcrumb-sep">/</span>
-      <span data-i18n="tr">İsra</span><span data-i18n="en">Isra</span>
-    </nav>
-
-    <section class="hero">
-      <div class="hero-app">
-        <img class="app-icon" src="../assets/isra-icon.png" alt="Isra app icon" width="68" height="68">
-        <div>
-          <div data-i18n="tr">
-            <h1>İsra</h1>
-            <p class="lead">
-              Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu yalnızca cihazınızda işleyen; reklamsız, sade ve çevrimdışı çalışabilen ibadet rehberi.
-            </p>
-            <div class="app-params">
-              <span class="app-param app-param-trust">Uygulama İçi %0 Reklam</span>
-              <span class="app-param app-param-trust">Takip SDK'sı Yok</span>
-              <span class="app-param app-param-feature">Çevrimdışı Hesaplama</span>
-              <span class="app-param app-param-pkg">com.kabusoftware.isra</span>
-            </div>
-            <div class="store-buttons" style="margin-top: 18px;">
-              <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
-                <span class="store-btn-text">
-                  <span class="store-btn-sub">Hemen İndir</span>
-                  <span class="store-btn-title">Google Play</span>
-                </span>
-              </a>
-              <button type="button" class="store-btn store-btn-soon" data-appstore-soon="İsra" data-appstore-soon-en="Isra" data-app-key="isra" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
-                <span class="store-btn-text">
-                  <span class="store-btn-sub">Yakında</span>
-                  <span class="store-btn-title">App Store</span>
-                </span>
-                <span class="soon-badge">Yakında</span>
-              </button>
-            </div>
-            <div class="btn-row isra-quick-nav">
-              <a class="btn btn-primary" href="#showcase">Tanıtım &amp; Ekranlar</a>
-              <a class="btn" href="#how-to-use">Nasıl Kullanırız?</a>
-              <a class="btn" href="./support/">Destek &amp; SSS</a>
-            </div>
-          </div>
-          <div data-i18n="en">
-            <h1>Isra</h1>
-            <p class="lead">
-              Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An ad-free, privacy-first worship companion that processes your location strictly on-device and works offline.
-            </p>
-            <div class="app-params">
-              <span class="app-param app-param-trust">Zero In-App Ads</span>
-              <span class="app-param app-param-trust">No Tracking SDKs</span>
-              <span class="app-param app-param-feature">Offline Calculation</span>
-              <span class="app-param app-param-pkg">com.kabusoftware.isra</span>
-            </div>
-            <div class="store-buttons" style="margin-top: 18px;">
-              <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
-                <span class="store-btn-text">
-                  <span class="store-btn-sub">Get it on</span>
-                  <span class="store-btn-title">Google Play</span>
-                </span>
-              </a>
-              <button type="button" class="store-btn store-btn-soon" data-appstore-soon="İsra" data-appstore-soon-en="Isra" data-app-key="isra" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
-                <span class="store-btn-text">
-                  <span class="store-btn-sub">Coming Soon</span>
-                  <span class="store-btn-title">App Store</span>
-                </span>
-                <span class="soon-badge">Soon</span>
-              </button>
-            </div>
-            <div class="btn-row isra-quick-nav">
-              <a class="btn btn-primary" href="#showcase">Promo &amp; Screenshots</a>
-              <a class="btn" href="#how-to-use">How to Use</a>
-              <a class="btn" href="./support/">Support &amp; FAQ</a>
-            </div>
+<html
+  lang="tr"
+  data-title-tr="İsra — KabuSoftware"
+  data-title-en="Isra — KabuSoftware"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>İsra — KabuSoftware</title>
+    <meta
+      name="description"
+      content="İsra by KabuSoftware: Namaz Vakti, Kur'an-ı Kerim, Hadis, Kıble, Yakındaki Camiler ve Esmaül Hüsna — Ekran görüntüleri, tanıtım videosu ve kullanım rehberi."
+    />
+    <link rel="icon" type="image/png" href="../assets/isra-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/style.css" />
+    <link rel="stylesheet" href="../assets/isra.css" />
+    <script src="../assets/lang.js"></script>
+    <script src="../assets/site.js" defer></script>
+    <script src="../assets/isra-media.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../">
+          <img
+            class="brand-logo"
+            src="../assets/kabusoftware-logo.png"
+            alt="KabuSoftware logo"
+            width="34"
+            height="34"
+          />
+          <span>KabuSoftware</span>
+        </a>
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Primary">
+            <a href="../">
+              <span data-i18n="tr">Uygulamalar</span>
+              <span data-i18n="en">Apps</span>
+            </a>
+            <a href="../support/">
+              <span data-i18n="tr">Destek</span>
+              <span data-i18n="en">Support</span>
+            </a>
+          </nav>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button
+              type="button"
+              class="lang-btn"
+              data-set-lang="tr"
+              aria-pressed="false"
+            >
+              TR
+            </button>
+            <button
+              type="button"
+              class="lang-btn"
+              data-set-lang="en"
+              aria-pressed="false"
+            >
+              EN
+            </button>
           </div>
         </div>
       </div>
-    </section>
+    </header>
 
-    <!-- 1. Promo Video & In-App Screenshots -->
-    <section id="showcase" aria-labelledby="showcase-heading">
-      <div class="section-header">
-        <h2 class="section-title" id="showcase-heading">
-          <span data-i18n="tr">Tanıtım Videosu ve Ekran Görüntüleri</span>
-          <span data-i18n="en">Promo Video &amp; App Screenshots</span>
-        </h2>
-        <span class="media-lang-note" data-i18n="en">
-          Media currently shows Turkish UI &amp; audio (EN assets coming soon)
-        </span>
-      </div>
+    <main class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../">KabuSoftware</a>
+        <span class="breadcrumb-sep">/</span>
+        <span data-i18n="tr">İsra</span><span data-i18n="en">Isra</span>
+      </nav>
 
-      <div class="promo-showcase">
-        <div class="promo-player-shell" id="isra-promo-player">
-          <div class="phone-frame">
-            <div class="phone-screen">
-              <video id="isra-promo-video" controls playsinline preload="metadata" poster="../assets/isra/promo-poster-tr.webp">
-                <source src="../assets/isra/isra-promo-tr.mp4" type="video/mp4">
-              </video>
-              <div class="promo-overlay" data-promo-overlay>
-                <button type="button" class="promo-play-btn" data-promo-play aria-label="Tanıtım videosunu oynat">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7,5 20,12 7,19"/></svg>
+      <section class="hero">
+        <div class="hero-app">
+          <img
+            class="app-icon"
+            src="../assets/isra-icon.png"
+            alt="Isra app icon"
+            width="68"
+            height="68"
+          />
+          <div>
+            <div data-i18n="tr">
+              <h1>İsra</h1>
+              <p class="lead">
+                Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu
+                yalnızca cihazınızda işleyen; reklamsız, sade ve çevrimdışı
+                çalışabilen ibadet rehberi.
+              </p>
+              <div class="app-params">
+                <span class="app-param app-param-trust"
+                  >Uygulama İçi %0 Reklam</span
+                >
+                <span class="app-param app-param-trust">Takip SDK'sı Yok</span>
+                <span class="app-param app-param-feature"
+                  >Çevrimdışı Hesaplama</span
+                >
+                <span class="app-param app-param-pkg"
+                  >com.kabusoftware.isra</span
+                >
+              </div>
+              <div class="store-buttons" style="margin-top: 18px">
+                <a
+                  class="store-btn store-btn-play"
+                  href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"
+                    />
+                  </svg>
+                  <span class="store-btn-text">
+                    <span class="store-btn-sub">Hemen İndir</span>
+                    <span class="store-btn-title">Google Play</span>
+                  </span>
+                </a>
+                <button
+                  type="button"
+                  class="store-btn store-btn-soon"
+                  data-appstore-soon="İsra"
+                  data-appstore-soon-en="Isra"
+                  data-app-key="isra"
+                  data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"
+                    />
+                  </svg>
+                  <span class="store-btn-text">
+                    <span class="store-btn-sub">Yakında</span>
+                    <span class="store-btn-title">App Store</span>
+                  </span>
+                  <span class="soon-badge">Yakında</span>
                 </button>
-                <span class="promo-status-pill" data-promo-status>
-                  <span data-i18n="tr">Tanıtımı İzle (0:30)</span>
-                  <span data-i18n="en">Watch Promo (0:30)</span>
-                </span>
+              </div>
+              <div class="btn-row isra-quick-nav">
+                <a class="btn btn-primary" href="#showcase"
+                  >Tanıtım &amp; Ekranlar</a
+                >
+                <a class="btn" href="#how-to-use">Nasıl Kullanırız?</a>
+                <a class="btn" href="./support/">Destek &amp; SSS</a>
+              </div>
+            </div>
+            <div data-i18n="en">
+              <h1>Isra</h1>
+              <p class="lead">
+                Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An
+                ad-free, privacy-first worship companion that processes your
+                location strictly on-device and works offline.
+              </p>
+              <div class="app-params">
+                <span class="app-param app-param-trust">Zero In-App Ads</span>
+                <span class="app-param app-param-trust">No Tracking SDKs</span>
+                <span class="app-param app-param-feature"
+                  >Offline Calculation</span
+                >
+                <span class="app-param app-param-pkg"
+                  >com.kabusoftware.isra</span
+                >
+              </div>
+              <div class="store-buttons" style="margin-top: 18px">
+                <a
+                  class="store-btn store-btn-play"
+                  href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"
+                    />
+                  </svg>
+                  <span class="store-btn-text">
+                    <span class="store-btn-sub">Get it on</span>
+                    <span class="store-btn-title">Google Play</span>
+                  </span>
+                </a>
+                <button
+                  type="button"
+                  class="store-btn store-btn-soon"
+                  data-appstore-soon="İsra"
+                  data-appstore-soon-en="Isra"
+                  data-app-key="isra"
+                  data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"
+                    />
+                  </svg>
+                  <span class="store-btn-text">
+                    <span class="store-btn-sub">Coming Soon</span>
+                    <span class="store-btn-title">App Store</span>
+                  </span>
+                  <span class="soon-badge">Soon</span>
+                </button>
+              </div>
+              <div class="btn-row isra-quick-nav">
+                <a class="btn btn-primary" href="#showcase"
+                  >Promo &amp; Screenshots</a
+                >
+                <a class="btn" href="#how-to-use">How to Use</a>
+                <a class="btn" href="./support/">Support &amp; FAQ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Promo Video & In-App Screenshots -->
+      <section id="showcase" aria-labelledby="showcase-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="showcase-heading">
+            <span data-i18n="tr">Tanıtım Videosu ve Ekran Görüntüleri</span>
+            <span data-i18n="en">Promo Video &amp; App Screenshots</span>
+          </h2>
+          <span class="media-lang-note" data-i18n="en">
+            Media currently shows Turkish UI &amp; audio (EN assets coming soon)
+          </span>
+        </div>
+
+        <div class="promo-showcase">
+          <div class="promo-player-shell" id="isra-promo-player">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <video
+                  id="isra-promo-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="../assets/isra/promo-poster-tr.webp"
+                >
+                  <source
+                    src="../assets/isra/isra-promo-tr.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <div class="promo-overlay" data-promo-overlay>
+                  <button
+                    type="button"
+                    class="promo-play-btn"
+                    data-promo-play
+                    aria-label="Tanıtım videosunu oynat"
+                  >
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <polygon points="7,5 20,12 7,19" />
+                    </svg>
+                  </button>
+                  <span class="promo-status-pill" data-promo-status>
+                    <span data-i18n="tr">Tanıtımı İzle (0:30)</span>
+                    <span data-i18n="en">Watch Promo (0:30)</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="promo-copy">
+            <div data-i18n="tr">
+              <h2>Günlük İbadetinize Sade ve Huzurlu Bir Rehber</h2>
+              <p class="lead">
+                İsra; namaz vakitlerini canlı yörünge sayacıyla takip etmenizi,
+                Mushaf düzeninde Kur'an okuyup kelime takibiyle dinlemenizi,
+                sahih hadislere ve kıble pusulasına reklamsız erişmenizi sağlar.
+              </p>
+              <div class="promo-highlights">
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Çevrimdışı vakit hesaplama, 4 nafile penceresi ve Hicrî
+                    takvim</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Kelime takipli sesli Kur'an, çoklu meal ve El-Muhtasar /
+                    Elmalılı tefsir</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >2150+ sahih hadis, şerh, kaynak bilgisi ve görsel paylaşım
+                    kartları</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Kıble haritası, yakındaki camiler ve 99 Esmaül Hüsna zikir
+                    sayacı</span
+                  >
+                </div>
+              </div>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="#how-to-use"
+                  >Adım Adım Nasıl Kullanılır? &darr;</a
+                >
+                <a class="btn" href="#screenshots">Tüm Ekranlara Bak</a>
+              </div>
+            </div>
+
+            <div data-i18n="en">
+              <h2>A Calm, Ad-Free Companion for Daily Worship</h2>
+              <p class="lead">
+                Track prayer times with a live orbital countdown, read and
+                listen to the Quran with word-level follow-along and tafsir,
+                explore authentic hadiths, and locate the Qibla or nearby
+                mosques — all offline-ready.
+              </p>
+              <div class="promo-highlights">
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Offline astronomical times, 4 nafl windows, and Hijri
+                    calendar</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Word-synced audio recitation, offline translations, and
+                    tafsir</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >2,150+ authentic hadiths with commentary and shareable
+                    quote cards</span
+                  >
+                </div>
+                <div class="promo-highlight-item">
+                  <span class="promo-highlight-dot" aria-hidden="true"></span>
+                  <span
+                    >Qibla compass &amp; map, nearby mosques walking guide, and
+                    99 Names</span
+                  >
+                </div>
+              </div>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="#how-to-use"
+                  >Explore Step-by-Step Guide &darr;</a
+                >
+                <a class="btn" href="#screenshots">Browse All Screenshots</a>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="promo-copy">
+        <div class="section-header" id="screenshots">
+          <h2 class="section-title">
+            <span data-i18n="tr">Ekran Görüntüleri</span>
+            <span data-i18n="en">Screenshots</span>
+          </h2>
+        </div>
+
+        <div
+          class="screenshots-track"
+          id="screenshots-track"
+          role="region"
+          aria-label="App screenshots"
+        >
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp"
+              data-caption-tr="Namaz Vakitleri ve Yörünge Sayacı"
+              data-caption-en="Prayer Times &amp; Orbital Countdown"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp"
+                    alt="Namaz Vakitleri ve Yörünge Sayacı"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">01</span>
+              <span data-i18n="tr">Namaz Vakitleri</span>
+              <span data-i18n="en">Prayer Times</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/02-vakit-takvimi.webp"
+              data-caption-tr="Haftalık ve Aylık Vakit Takvimi"
+              data-caption-en="Weekly &amp; Monthly Prayer Calendar"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/02-vakit-takvimi.webp"
+                    alt="Vakit Takvimi"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">02</span>
+              <span data-i18n="tr">Vakit Takvimi</span>
+              <span data-i18n="en">Prayer Calendar</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/03-bildirimler.webp"
+              data-caption-tr="Vakit Bildirimleri ve Sabit Vakit Çubuğu"
+              data-caption-en="Prayer Alerts &amp; Persistent Bar"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/03-bildirimler.webp"
+                    alt="Bildirim Ayarları"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">03</span>
+              <span data-i18n="tr">Bildirim Ayarları</span>
+              <span data-i18n="en">Notification Settings</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/04-widgetlar.webp"
+              data-caption-tr="Ana Ekran Widget'ları (2×2 ve 5×2)"
+              data-caption-en="Home Screen Widgets (2×2 &amp; 5×2)"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/04-widgetlar.webp"
+                    alt="Ana Ekran Widget'ları"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">04</span>
+              <span data-i18n="tr">Ana Ekran Widget'ları</span>
+              <span data-i18n="en">Home Widgets</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/05-kuran-ana.webp"
+              data-caption-tr="Kur'an-ı Kerim: Hatim, Cüz ve Sesli Okuma"
+              data-caption-en="Noble Quran: Hatim, Juz &amp; Audio"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/05-kuran-ana.webp"
+                    alt="Kur'an-ı Kerim Ana Ekran"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">05</span>
+              <span data-i18n="tr">Kur'an &amp; Hatim</span>
+              <span data-i18n="en">Quran &amp; Hatim</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp"
+              data-caption-tr="Mushaf Sayfa Okuyucu (Doğal Mushaf Sarısı)"
+              data-caption-en="Mushaf Page Reader"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp"
+                    alt="Mushaf Sayfa Görünümü"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">06</span>
+              <span data-i18n="tr">Mushaf Okuma</span>
+              <span data-i18n="en">Mushaf Reader</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/07-kuran-tefsir.webp"
+              data-caption-tr="Tek Dokunuşla Ayet Tefsiri"
+              data-caption-en="One-Tap Verse Tafsir"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/07-kuran-tefsir.webp"
+                    alt="Kur'an Ayet Tefsiri"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">07</span>
+              <span data-i18n="tr">Ayet Tefsiri</span>
+              <span data-i18n="en">Verse Tafsir</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/08-hadisler.webp"
+              data-caption-tr="Hadis-i Şerifler: Günün Hadisi ve 7 Ana Konu"
+              data-caption-en="Hadiths: Daily Hadith &amp; Topic Tree"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/08-hadisler.webp"
+                    alt="Hadis-i Şerifler"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">08</span>
+              <span data-i18n="tr">Hadis Arşivi</span>
+              <span data-i18n="en">Hadith Archive</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/09-hadis-detay.webp"
+              data-caption-tr="Hadis Metni, Şerh ve Sıhhat Kaynağı"
+              data-caption-en="Hadith Detail, Commentary &amp; Sources"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/09-hadis-detay.webp"
+                    alt="Hadis Detay Görünümü"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">09</span>
+              <span data-i18n="tr">Hadis Detayı &amp; Şerh</span>
+              <span data-i18n="en">Hadith Detail</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/10-kible-pusula.webp"
+              data-caption-tr="Manyetik Parazit Algılamalı Kıble Pusulası"
+              data-caption-en="Qibla Compass with Interference Check"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/10-kible-pusula.webp"
+                    alt="Kıble Pusulası"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">10</span>
+              <span data-i18n="tr">Kıble Pusulası</span>
+              <span data-i18n="en">Qibla Compass</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/11-kible-harita.webp"
+              data-caption-tr="Kıble Harita Görünümü (Kâbe Hattı)"
+              data-caption-en="Qibla Map View (Kaaba Line)"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/11-kible-harita.webp"
+                    alt="Kıble Harita Görünümü"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">11</span>
+              <span data-i18n="tr">Kıble Haritası</span>
+              <span data-i18n="en">Qibla Map</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp"
+              data-caption-tr="Yakındaki Camiler ve Uygulama İçi Yürüyüş Tarifi"
+              data-caption-en="Nearby Mosques &amp; Walking Directions"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp"
+                    alt="Yakındaki Camiler"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">12</span>
+              <span data-i18n="tr">Yakındaki Camiler</span>
+              <span data-i18n="en">Nearby Mosques</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/13-esmaul-husna.webp"
+              data-caption-tr="Esmaül Hüsna: Allah'ın 99 Güzel İsmi"
+              data-caption-en="Esmaul Husna: 99 Names of Allah"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/13-esmaul-husna.webp"
+                    alt="Esmaül Hüsna Listesi"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">13</span>
+              <span data-i18n="tr">Esmaül Hüsna</span>
+              <span data-i18n="en">99 Names</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/14-esma-zikir.webp"
+              data-caption-tr="Ebced, 33 ve 99 Hedefli Zikir Sayacı"
+              data-caption-en="Dhikr Counter with Ebced, 33 &amp; 99 Targets"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/14-esma-zikir.webp"
+                    alt="Esmaül Hüsna Zikir Sayacı"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">14</span>
+              <span data-i18n="tr">Zikir Sayacı</span>
+              <span data-i18n="en">Dhikr Counter</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-gallery-item
+              data-lightbox-src="../assets/isra/screenshots/tr/15-ayarlar.webp"
+              data-caption-tr="Ayarlar: Tema, Konum, Dil ve Kişiselleştirme"
+              data-caption-en="Settings: Theme, Location &amp; Personalization"
+            >
+              <div class="phone-frame">
+                <div class="phone-screen phone-screen-app">
+                  <img
+                    src="../assets/isra/screenshots/tr/15-ayarlar.webp"
+                    alt="Ayarlar Ekranı"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="shot-zoom-hint" aria-hidden="true"
+                    ><svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 3 21 3 21 9" />
+                      <polyline points="9 21 3 21 3 15" />
+                      <line x1="21" y1="3" x2="14" y2="10" />
+                      <line x1="3" y1="21" x2="10" y2="14" /></svg
+                  ></span>
+                </div>
+              </div>
+            </button>
+            <figcaption class="shot-caption">
+              <span class="shot-num">15</span>
+              <span data-i18n="tr">Ayarlar</span>
+              <span data-i18n="en">Settings</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2. Horizontal Swipeable "How to Use" Module Guide -->
+      <section id="how-to-use" aria-labelledby="guide-heading">
+        <div class="section-header">
+          <h2 class="section-title" id="guide-heading">
+            <span data-i18n="tr">Nasıl Kullanırız?</span>
+            <span data-i18n="en">How to Use Isra</span>
+          </h2>
+          <div class="carousel-controls">
+            <button
+              type="button"
+              class="carousel-btn"
+              id="guide-prev"
+              aria-label="Previous module"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <span class="carousel-counter" id="guide-counter">1 / 8</span>
+            <button
+              type="button"
+              class="carousel-btn"
+              id="guide-next"
+              aria-label="Next module"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="guide-shell">
+          <div class="guide-toolbar">
+            <div class="guide-tabs" role="tablist" aria-label="App modules">
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="true"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <span data-i18n="tr">1. Vakitler</span
+                ><span data-i18n="en">1. Prayer Times</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                </svg>
+                <span data-i18n="tr">2. Bildirim &amp; Widget</span
+                ><span data-i18n="en">2. Alerts &amp; Widgets</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+                <span data-i18n="tr">3. Kur'an &amp; Hatim</span
+                ><span data-i18n="en">3. Quran &amp; Hatim</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path
+                    d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                  />
+                </svg>
+                <span data-i18n="tr">4. Mushaf &amp; Tefsir</span
+                ><span data-i18n="en">4. Mushaf &amp; Tafsir</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span data-i18n="tr">5. Hadisler</span
+                ><span data-i18n="en">5. Hadiths</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polygon
+                    points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
+                  />
+                </svg>
+                <span data-i18n="tr">6. Kıble</span
+                ><span data-i18n="en">6. Qibla</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span data-i18n="tr">7. Camiler</span
+                ><span data-i18n="en">7. Mosques</span>
+              </button>
+              <button
+                type="button"
+                class="guide-tab"
+                role="tab"
+                aria-selected="false"
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  />
+                </svg>
+                <span data-i18n="tr">8. Esma &amp; Ayarlar</span
+                ><span data-i18n="en">8. 99 Names &amp; Settings</span>
+              </button>
+            </div>
+            <div class="guide-progress" aria-hidden="true">
+              <div class="guide-progress-fill" id="guide-progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="guide-track" id="guide-track">
+            <!-- Module 1 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp"
+                  data-caption-tr="Namaz Vakitleri ve Yörünge Sayacı"
+                  data-caption-en="Prayer Times &amp; Orbital Countdown"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp"
+                        alt="Namaz Vakitleri"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 01 / 08</span>
+                    <span class="badge">Çevrimdışı Hesaplama</span>
+                  </div>
+                  <h3>Namaz Vakitleri, Yörünge Sayacı ve Takvim</h3>
+                  <p class="guide-intro">
+                    Bulunduğunuz şehrin günlük 6 vaktini, nafile pencerelerini
+                    (İşrak, Duha, Evvabin, Teheccüd) ve Hicrî tarihi tek bakışta
+                    takip edin.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >İlk kurulumda GPS izniyle veya
+                        <strong
+                          >Ayarlar &gt; Konum Ayarları &gt; Yeni Konum
+                          Ekle</strong
+                        >
+                        üzerinden il/ilçe seçerek konumunuzu ekleyin (10 konuma
+                        kadar kaydedebilirsiniz).</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Konum çubuğundaki <strong>⇄</strong> simgesiyle kayıtlı
+                        şehirler arasında hızlıca geçiş yapın; üstteki tarih
+                        şeridine dokunarak <strong>Vakit Takvimi</strong>ni
+                        açın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Takvim içinden <strong>Haftalık</strong>,
+                        <strong>Aylık</strong> veya 180 güne kadar özel tarih
+                        aralığı görüntüleyin ve kandil/özel dini günleri
+                        inceleyin.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Ana vakit listesindeki herhangi
+                      bir vakit satırına dokunarak o vaktin bildirimini ve ezan
+                      sesini anında düzenleyebilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 01 / 08</span>
+                    <span class="badge">Offline Engine</span>
+                  </div>
+                  <h3>Prayer Times, Orbital Countdown &amp; Calendar</h3>
+                  <p class="guide-intro">
+                    Follow all 6 daily prayer times, nafl windows (Ishraq, Duha,
+                    Awwabin, Tahajjud), and the Hijri date on a live orbital
+                    dial.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Set your city via GPS or manually under
+                        <strong
+                          >Settings &gt; Location Settings &gt; Add Location
+                          Manually</strong
+                        >
+                        (save up to 10 locations).</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Use the quick-switch <strong>⇄</strong> button on the
+                        location bar to toggle saved cities, or tap the date
+                        strip to open the full
+                        <strong>Prayer Calendar</strong>.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Switch between <strong>Weekly</strong>,
+                        <strong>Monthly</strong>, or custom date ranges up to
+                        180 days with Islamic special day badges.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Tap any prayer row on the main
+                      screen to jump directly into that prayer's alert and sound
+                      settings.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 2 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/03-bildirimler.webp"
+                  data-caption-tr="Bildirim Ayarları ve Sabit Vakit Çubuğu"
+                  data-caption-en="Notification Settings &amp; Persistent Bar"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/03-bildirimler.webp"
+                        alt="Bildirim Ayarları"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 02 / 08</span>
+                    <span class="badge">Sabit Çubuk &amp; Widget</span>
+                  </div>
+                  <h3>Akıllı Bildirimler ve Ana Ekran Widget'ları</h3>
+                  <p class="guide-intro">
+                    Her vakit için vaktinde veya vaktinden önce özel ezan/uyarı
+                    sesi ayarlayın; bildirim panelinde ve ana ekranda canlı geri
+                    sayım görün.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        ><strong>Ayarlar &gt; Bildirim Ayarları</strong>
+                        bölümünden <strong>Sabit Vakit Bildirimi</strong>ni
+                        açtığınızda bildirim panelinde günün 6 vakti ve durum
+                        çubuğunda kalan dakika sayacı görünür.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >İmsak'tan Yatsı'ya her vakit kartında
+                        <strong>Vaktinde Bildirim</strong> ve
+                        <strong>Vaktinden Önce Bildirim</strong> (örn. 45 dk
+                        önce) ile farklı sesler seçin.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        ><strong>Ayarlar &gt; Ana Ekran Widget'ları</strong>
+                        sayfasından <strong>2×2 Dairesel Vakit</strong> veya
+                        <strong>5×2 Geniş Takvim</strong> widget'ını tek
+                        dokunuşla ana ekranınıza sabitleyin.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Bildirimlerin gecikmemesi için
+                      karttaki <em>Arka Plan ve Pil Kısıtlaması</em> bölümünden
+                      İsra için pil kısıtlamasını "Kısıtlanmamış" yapın.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 02 / 08</span>
+                    <span class="badge">Persistent Bar &amp; Widgets</span>
+                  </div>
+                  <h3>Smart Alerts &amp; Home Screen Widgets</h3>
+                  <p class="guide-intro">
+                    Configure per-prayer on-time and pre-prayer adhan sounds,
+                    plus a live persistent notification and adaptive Android
+                    widgets.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Enable <strong>Persistent Notification</strong> under
+                        <strong>Settings &gt; Notification Settings</strong> to
+                        keep all 6 daily times and a live countdown pinned in
+                        your shade.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Expand any prayer card to enable
+                        <strong>On-Time</strong> or
+                        <strong>Pre-Prayer</strong> alerts with custom adhan
+                        audio or system ringtones.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Open
+                        <strong>Settings &gt; Home Screen Widgets</strong> and
+                        tap <strong>+ Add</strong> to pin the
+                        <strong>2×2 Circular</strong> or
+                        <strong>5×2 Wide Calendar</strong> widget.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Set battery optimization to
+                      "Unrestricted" right from Notification Settings for
+                      rock-solid exact alarm delivery.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 3 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/05-kuran-ana.webp"
+                  data-caption-tr="Kur'an-ı Kerim: Hatim, Cüz ve Sesli Okuma"
+                  data-caption-en="Noble Quran: Hatim, Juz &amp; Audio"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/05-kuran-ana.webp"
+                        alt="Kur'an Ana Sayfa"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 03 / 08</span>
+                    <span class="badge">Hatim &amp; Sesli Kur'an</span>
+                  </div>
+                  <h3>Kur'an-ı Kerim, Hatim/Cüz Takibi ve Arama</h3>
+                  <p class="guide-intro">
+                    Birden fazla hatmi ve aldığınız cüzleri aynı anda takip
+                    edin; kaldığınız ayetten kesintisiz sesli dinlemeye devam
+                    edin.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Üstteki
+                        <strong>Hatimler | Cüzlerim</strong> sekmelerinden ve
+                        <strong>+</strong> düğmesinden yeni hatim başlatın veya
+                        1–30. cüzlerden aldıklarınızı takibe alın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        ><strong>Kur'an Dinlemeye Başla</strong> kartıyla ana
+                        sesli okuma oturumunuzu başlatın; istediğiniz okuyucuyu
+                        seçip sureleri çevrimdışı indirin.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        ><strong>Sure Listesi</strong> (Mushaf/Alfabetik/Nüzul
+                        sıralama),
+                        <strong>Hızlı Git</strong> (sure/ayet/sayfa/cüz),
+                        <strong>Ayet Ara</strong> (meal içi kelime arama),
+                        <strong>Hatim Duası</strong> ve
+                        <strong>Secde Ayetleri</strong>ne tek dokunuşla
+                        ulaşın.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Tamamladığınız hatim ve cüzlerin
+                      başlangıç/bitiş tarihlerini üstteki saat (Geçmiş)
+                      simgesinden görüntüleyebilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 03 / 08</span>
+                    <span class="badge">Hatim &amp; Audio</span>
+                  </div>
+                  <h3>Noble Quran, Hatim/Juz Tracking &amp; Search</h3>
+                  <p class="guide-intro">
+                    Track multiple Hatims and personal Juz assignments
+                    simultaneously, and resume your audio recitation right where
+                    you left off.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Switch between <strong>Hatims | My Juz</strong> at the
+                        top and tap <strong>+</strong> to start a new Hatim or
+                        mark specific Juz 1–30 as active.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Use the <strong>Audio Quran</strong> card to stream or
+                        permanently download surahs for offline listening across
+                        reciters.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Browse the
+                        <strong>Surah Index</strong>
+                        (Mushaf/Alphabetical/Revelation order),
+                        <strong>Quick Jump</strong>,
+                        <strong>Verse Search</strong>,
+                        <strong>Hatim Dua</strong>, and
+                        <strong>Sajda Verses</strong>.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Tap the history icon next to + to
+                      review completed Hatims and Juz with start and finish
+                      dates.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 4 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp"
+                  data-caption-tr="Mushaf Sayfa Okuyucu ve Tefsir"
+                  data-caption-en="Mushaf Reader &amp; Verse Tafsir"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp"
+                        alt="Mushaf Sayfa Okuma"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 04 / 08</span>
+                    <span class="badge">Kelime Takipli Okuma</span>
+                  </div>
+                  <h3>Mushaf Görünümü, Kelime Takibi ve Tefsir</h3>
+                  <p class="guide-intro">
+                    Klasik sağdan sola (RTL) Mushaf sayfa düzeninde Arapça,
+                    Arapça + Meal veya sadece Meal görünümüyle okuyun.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Sayfaları sağdan sola çevirerek okuyun; iki
+                        parmağınızla yakınlaştırıp uzaklaştırarak yazı boyutunu
+                        rahatça ayarlayın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Herhangi bir ayete basılı tutarak açılan menüden
+                        <strong>Dinle</strong> (kelime-harf vurgulu takip),
+                        <strong>Tefsir</strong> (El-Muhtasar / Elmalılı),
+                        <strong>Kaydet</strong> veya
+                        <strong>Paylaş</strong> seçeneklerini kullanın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Alt çubuktaki <strong>Ayarlar</strong> düğmesinden
+                        Mushaf arka plan rengini, 3 farklı Arapça yazı tipini ve
+                        çevrimdışı meal/tefsir paketlerini yönetin.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Sayfaya bir kez dokunduğunuzda
+                      açılan <strong>İşaretle</strong> düğmesiyle önemli
+                      sayfaları yer imlerinize ekleyebilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 04 / 08</span>
+                    <span class="badge">Word-Synced Reading</span>
+                  </div>
+                  <h3>Mushaf Reader, Word Follow-Along &amp; Tafsir</h3>
+                  <p class="guide-intro">
+                    Read in authentic right-to-left Mushaf pages with Arabic,
+                    Arabic + Translation, or Translation-only layouts.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Swipe right-to-left across pages and pinch-to-zoom
+                        anytime to adjust Arabic text size smoothly.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Long-press any verse to <strong>Listen</strong> (with
+                        live word-by-word highlight), read
+                        <strong>Tafsir</strong>, <strong>Save</strong> verses,
+                        or generate a <strong>Share</strong> card.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Tap <strong>Settings</strong> at the bottom of the
+                        reader to pick Mushaf paper tint, Arabic font families,
+                        and offline translation/tafsir packs.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Tap the page once to reveal the
+                      <strong>Bookmark</strong> button and save pages for quick
+                      return later.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 5 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/08-hadisler.webp"
+                  data-caption-tr="Hadis-i Şerifler ve Kategoriler"
+                  data-caption-en="Hadiths &amp; Category Tree"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/08-hadisler.webp"
+                        alt="Hadis-i Şerifler"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 05 / 08</span>
+                    <span class="badge">2150+ Sahih Hadis</span>
+                  </div>
+                  <h3>Hadis-i Şerifler, Şerh ve Konu Arama</h3>
+                  <p class="guide-intro">
+                    433 alt kategoriye ayrılmış 2150+ sahih hadisi şerhleri,
+                    çıkarılan hükümleri ve Arapça asıllarıyla çevrimdışı okuyun.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Her gün yenilenen <strong>Günün Hadisi</strong> kartını
+                        okuyun veya <strong>Paylaş</strong> ile görsel kart
+                        oluşturun.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Arama çubuğundan hadis metni, konu başlığı veya
+                        doğrudan numara (örn. <code>#8293</code>) ile anında
+                        arama yapın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Hadis detay ekranında Arapça metni ve
+                        <strong>Hadis Şerhi</strong>ni inceleyin; alt çubuktan
+                        <strong>Kaydet</strong> veya
+                        <strong>Sonra Oku</strong> listelerine ekleyin.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong>
+                      <em>Ayarlar &gt; Hadis Ayarları</em> üzerinden uygulama
+                      dilinden bağımsız olarak Türkçe veya İngilizce hadis
+                      paketi indirebilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 05 / 08</span>
+                    <span class="badge">2,150+ Hadiths</span>
+                  </div>
+                  <h3>Authentic Hadiths, Commentary &amp; Search</h3>
+                  <p class="guide-intro">
+                    Explore 2,150+ categorized hadiths across 433 subtopics
+                    offline, complete with Arabic text, commentary, and
+                    authenticity grading.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Read the daily refreshed
+                        <strong>Hadith of the Day</strong> card or share it as a
+                        formatted image card.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Search across category titles, Arabic or translated
+                        text, and exact hadith IDs (e.g.
+                        <code>#8293</code>).</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Open any hadith to expand
+                        <strong>Arabic Text</strong> and
+                        <strong>Commentary</strong>, and use
+                        <strong>Save</strong> or
+                        <strong>Read Later</strong> lists.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Download or switch Turkish/English
+                      Hadith packs independently of your app UI language under
+                      <em>Settings &gt; Hadith Settings</em>.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 6 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/10-kible-pusula.webp"
+                  data-caption-tr="Kıble Pusulası ve Kâbe Mesafesi"
+                  data-caption-en="Qibla Compass &amp; Kaaba Distance"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/10-kible-pusula.webp"
+                        alt="Kıble Pusulası"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 06 / 08</span>
+                    <span class="badge">Pusula &amp; Harita</span>
+                  </div>
+                  <h3>Kıble Pusulası ve Harita Görünümü</h3>
+                  <p class="guide-intro">
+                    <strong>Araçlar &gt; Kıble Pusulası</strong> üzerinden Kâbe
+                    yönünü, gerçek manyetik sapma düzeltmesi ve Kâbe mesafesiyle
+                    birlikte görün.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Telefonu yere paralel tutun ve yönlendirme okunu takip
+                        ederek cihazı kıble derecesine hizalayın; yön
+                        doğrulandığında yeşil onay görünür.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Üstte manyetik parazit veya düşük kalibrasyon uyarısı
+                        (<strong>µT</strong>) çıkarsa rozete dokunup 8 çizme
+                        kalibrasyon rehberini uygulayın.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Manyetik ortamda emin olmak için
+                        <strong>Harita</strong> sekmesine geçin; haritadaki
+                        binalar ve sokaklarla kıble çizgisini görsel olarak
+                        doğrulayın.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Harita modunda sağdaki katman
+                      düğmesiyle <em>Uydu</em> görünümüne geçebilir, yön
+                      kilidiyle haritayı cihazla döndürebilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 06 / 08</span>
+                    <span class="badge">Compass &amp; Map</span>
+                  </div>
+                  <h3>Qibla Compass &amp; Map Verification</h3>
+                  <p class="guide-intro">
+                    Open <strong>Tools &gt; Qibla Compass</strong> to view the
+                    exact Kaaba bearing with geomagnetic declination correction
+                    and distance.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Hold your phone flat and follow the on-screen turn
+                        prompt until the indicator locks green onto the Qibla
+                        direction.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >If magnetic interference (µT) or low accuracy is
+                        detected, tap the status pill for the live figure-8
+                        calibration guide.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Switch to the <strong>Map</strong> tab anytime to
+                        verify the great-circle Qibla line against real streets
+                        and buildings.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> In Map mode, toggle
+                      <em>Satellite</em> imagery or switch between Heading-Up
+                      and North-Up orientation.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 7 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp"
+                  data-caption-tr="Yakındaki Camiler ve Yürüyüş Tarifi"
+                  data-caption-en="Nearby Mosques &amp; Walking Directions"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp"
+                        alt="Yakındaki Camiler"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 07 / 08</span>
+                    <span class="badge">Canlı Harita &amp; Rota</span>
+                  </div>
+                  <h3>Yakındaki Camiler ve Yürüyüş Tarifi</h3>
+                  <p class="guide-intro">
+                    <strong>Araçlar &gt; Yakındaki Camiler</strong> sayfasıyla
+                    çevrenizdeki camileri mesafe sırasına göre listeleyin ve
+                    adım adım yürüyün.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Harita canlı GPS konumunuzu (veya GPS kapalıysa kayıtlı
+                        konumunuzu) kullanarak çevredeki tüm camileri otomatik
+                        bulur.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Alttaki çekmeceyi yukarı kaydırarak cami adlarını,
+                        adreslerini ve metre/kilometre bazlı mesafeleri
+                        inceleyin.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Bir camiyi seçip
+                        <strong>Yürüyüş Tarifini Başlat</strong> düğmesine
+                        dokunun; uygulamadan çıkmadan canlı adım adım
+                        yönlendirme alın.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Dilerseniz aynı panel içinden tek
+                      dokunuşla rotayı harici olarak Google Maps'te de
+                      açabilirsiniz.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 07 / 08</span>
+                    <span class="badge">Live Map &amp; Routing</span>
+                  </div>
+                  <h3>Nearby Mosques &amp; In-App Walking Guide</h3>
+                  <p class="guide-intro">
+                    Find mosques around your live GPS or saved location under
+                    <strong>Tools &gt; Nearby Mosques</strong>, sorted by
+                    distance.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >The map automatically discovers surrounding mosques on
+                        standard or satellite layers with live distance
+                        badges.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Drag the bottom glass sheet upward to browse mosque
+                        names, addresses, and exact distances.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Select any mosque and tap
+                        <strong>Start Walking Directions</strong> for
+                        turn-by-turn navigation directly inside Isra.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> Need external driving directions?
+                      Tap the <em>Google Maps</em> button right inside the
+                      mosque sheet.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Module 8 -->
+            <article class="guide-slide">
+              <div class="guide-shot-wrap">
+                <button
+                  type="button"
+                  class="shot-trigger"
+                  data-lightbox-src="../assets/isra/screenshots/tr/14-esma-zikir.webp"
+                  data-caption-tr="Esmaül Hüsna ve Zikir Sayacı"
+                  data-caption-en="Esmaul Husna &amp; Dhikr Counter"
+                >
+                  <div class="phone-frame">
+                    <div class="phone-screen phone-screen-app">
+                      <img
+                        src="../assets/isra/screenshots/tr/14-esma-zikir.webp"
+                        alt="Esmaül Hüsna Zikir Sayacı"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <span class="shot-zoom-hint" aria-hidden="true"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="15 3 21 3 21 9" />
+                          <polyline points="9 21 3 21 3 15" />
+                          <line x1="21" y1="3" x2="14" y2="10" />
+                          <line x1="3" y1="21" x2="10" y2="14" /></svg
+                      ></span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+              <div class="guide-content">
+                <div data-i18n="tr">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Modül 08 / 08</span>
+                    <span class="badge">Esmaül Hüsna &amp; Tema</span>
+                  </div>
+                  <h3>Esmaül Hüsna Zikir Sayacı ve Kişiselleştirme</h3>
+                  <p class="guide-intro">
+                    99 güzel ismi anlamları, faziletleri ve Kur'an ayet
+                    referanslarıyla öğrenin; uygulamayı kendi zevkinize göre
+                    özelleştirin.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        ><strong>Araçlar &gt; Esmaül Hüsna</strong> içinden bir
+                        isim seçin; zikir küresine dokunarak
+                        <strong>Ebced</strong>, <strong>33</strong>,
+                        <strong>99</strong> veya
+                        <strong>Serbest</strong> hedefle zikredin.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >İsim detayının altındaki
+                        <strong>Kur'an'da Geçtiği Ayetler</strong> etiketlerine
+                        dokunarak doğrudan Mushaf'ta o ayete gidin.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        ><strong>Ayarlar</strong> sekmesinden
+                        Aydınlık/Karanlık/Otomatik (Güneş–Akşam) modunu, 5 tema
+                        rengini, Hicrî takvim yöntemini ve tanıtım turlarını
+                        yönetin.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>İpucu:</strong> Tüm zikir sayımlarınız, favori
+                      isimleriniz ve tema tercihleriniz yalnızca kendi
+                      cihazınızda güvenle saklanır.</span
+                    >
+                  </div>
+                </div>
+                <div data-i18n="en">
+                  <div class="guide-badge-row">
+                    <span class="guide-module-pill">Module 08 / 08</span>
+                    <span class="badge">99 Names &amp; Themes</span>
+                  </div>
+                  <h3>99 Names Dhikr Counter &amp; Personalization</h3>
+                  <p class="guide-intro">
+                    Reflect on the 99 Beautiful Names with virtues and Quranic
+                    verse links, and tailor Isra's look and feel to your
+                    preference.
+                  </p>
+                  <ol class="guide-steps">
+                    <li>
+                      <span class="step-num">1</span
+                      ><span
+                        >Open <strong>Tools &gt; Esmaul Husna</strong>, pick a
+                        name, and tap the orbital sphere using
+                        <strong>Ebced</strong>, <strong>33</strong>,
+                        <strong>99</strong>, or
+                        <strong>Free</strong> goals.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">2</span
+                      ><span
+                        >Tap any <strong>Quran Reference</strong> chip below a
+                        name to jump straight to that verse in the Mushaf
+                        reader.</span
+                      >
+                    </li>
+                    <li>
+                      <span class="step-num">3</span
+                      ><span
+                        >Use <strong>Settings</strong> to configure
+                        Light/Dark/Auto (Sunrise–Maghrib) theme, 5 accent
+                        palettes, Hijri method, and replayable Feature
+                        Tours.</span
+                      >
+                    </li>
+                  </ol>
+                  <div class="guide-tip">
+                    <span
+                      ><strong>Tip:</strong> All dhikr counts, favorites, and
+                      personal preferences stay 100% on your device.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Core Highlights -->
+      <section class="card">
+        <div data-i18n="tr">
+          <h2>Temel Özellikler</h2>
+          <ul class="checklist">
+            <li>
+              Çevrimdışı astronomik hesaplama ile günlük, haftalık, aylık ve 180
+              güne kadar özel tarih aralığı namaz vakitleri, canlı yörünge geri
+              sayımı ve 10 adede kadar kayıtlı konum desteği.
+            </li>
+            <li>
+              Mushaf sayfa düzeninde Kur'an-ı Kerim okuyucu (Arapça, Arapça +
+              Meal, Meal), kelime takipli sesli okuma, çevrimdışı meal/tefsir
+              paketleri, Hatim ve 1–30. Cüz ilerleme takibi.
+            </li>
+            <li>
+              Uygulama dilinden bağımsız indirilebilir Türkçe/İngilizce dil
+              paketleriyle 2150+ sahih Hadis arşivi, günün ayeti/hadisi/ismi ve
+              kaydetme listeleri.
+            </li>
+            <li>
+              Vakit bazlı ve vakit öncesi ezan/uyarı bildirimleri, bildirim
+              panelinde sabit vakit görünümü, Android ana ekran widget'ları (2×2
+              &amp; 5×2), Kıble pusulası/haritası, Yakındaki Camiler ve Esmaül
+              Hüsna.
+            </li>
+          </ul>
+        </div>
+        <div data-i18n="en">
+          <h2>Core Highlights</h2>
+          <ul class="checklist">
+            <li>
+              Offline astronomical prayer time calculation with daily, weekly,
+              monthly, and custom date-range calendars (up to 180 days), live
+              orbital countdown, and up to 10 saved locations.
+            </li>
+            <li>
+              Mushaf-style page-by-page Quran reader (Arabic, Arabic +
+              Translation, Translation-only) with word-synced audio recitation,
+              offline translations &amp; tafsir, Hatim, and 1–30 Juz tracking.
+            </li>
+            <li>
+              Offline categorized Hadith archive (2,150+ hadiths) with
+              downloadable TR/EN language packs independent of app language,
+              daily verse/hadith/name cards, and Saved / Read Later lists.
+            </li>
+            <li>
+              Per-prayer on-time and pre-prayer alerts, persistent live
+              countdown notification, Android home screen widgets (2×2 &amp;
+              5×2), Qibla compass/map, Nearby Mosques, and 99 Names dhikr
+              counter.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Legal & Support Links -->
+      <div class="grid-3">
+        <a class="card card-link" href="./privacy/">
           <div data-i18n="tr">
-            <h2>Günlük İbadetinize Sade ve Huzurlu Bir Rehber</h2>
-            <p class="lead">
-              İsra; namaz vakitlerini canlı yörünge sayacıyla takip etmenizi, Mushaf düzeninde Kur'an okuyup kelime takibiyle dinlemenizi, sahih hadislere ve kıble pusulasına reklamsız erişmenizi sağlar.
+            <h2>Gizlilik Politikası</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              Cihaz içi konum ve pusula işleme, yerel veri depolama, bildirimler
+              ve çevrimdışı içerik indirmeleri.
             </p>
-            <div class="promo-highlights">
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Çevrimdışı vakit hesaplama, 4 nafile penceresi ve Hicrî takvim</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Kelime takipli sesli Kur'an, çoklu meal ve El-Muhtasar / Elmalılı tefsir</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>2150+ sahih hadis, şerh, kaynak bilgisi ve görsel paylaşım kartları</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Kıble haritası, yakındaki camiler ve 99 Esmaül Hüsna zikir sayacı</span>
-              </div>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="#how-to-use">Adım Adım Nasıl Kullanılır? &darr;</a>
-              <a class="btn" href="#screenshots">Tüm Ekranlara Bak</a>
-            </div>
           </div>
-
           <div data-i18n="en">
-            <h2>A Calm, Ad-Free Companion for Daily Worship</h2>
-            <p class="lead">
-              Track prayer times with a live orbital countdown, read and listen to the Quran with word-level follow-along and tafsir, explore authentic hadiths, and locate the Qibla or nearby mosques — all offline-ready.
+            <h2>Privacy Policy</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              On-device location &amp; compass processing, local storage,
+              notifications, and offline pack downloads.
             </p>
-            <div class="promo-highlights">
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Offline astronomical times, 4 nafl windows, and Hijri calendar</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Word-synced audio recitation, offline translations, and tafsir</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>2,150+ authentic hadiths with commentary and shareable quote cards</span>
-              </div>
-              <div class="promo-highlight-item">
-                <span class="promo-highlight-dot" aria-hidden="true"></span>
-                <span>Qibla compass &amp; map, nearby mosques walking guide, and 99 Names</span>
-              </div>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="#how-to-use">Explore Step-by-Step Guide &darr;</a>
-              <a class="btn" href="#screenshots">Browse All Screenshots</a>
-            </div>
           </div>
-        </div>
-      </div>
-
-      <div class="section-header" id="screenshots">
-        <h2 class="section-title">
-          <span data-i18n="tr">Ekran Görüntüleri (15 Ekran)</span>
-          <span data-i18n="en">Screenshots (15 Screens)</span>
-        </h2>
-      </div>
-
-      <div class="screenshots-track" id="screenshots-track" role="region" aria-label="App screenshots">
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" data-caption-tr="Namaz Vakitleri ve Yörünge Sayacı" data-caption-en="Prayer Times &amp; Orbital Countdown">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" alt="Namaz Vakitleri ve Yörünge Sayacı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">01</span>
-            <span data-i18n="tr">Namaz Vakitleri</span>
-            <span data-i18n="en">Prayer Times</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/02-vakit-takvimi.webp" data-caption-tr="Haftalık ve Aylık Vakit Takvimi" data-caption-en="Weekly &amp; Monthly Prayer Calendar">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/02-vakit-takvimi.webp" alt="Vakit Takvimi" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">02</span>
-            <span data-i18n="tr">Vakit Takvimi</span>
-            <span data-i18n="en">Prayer Calendar</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/03-bildirimler.webp" data-caption-tr="Vakit Bildirimleri ve Sabit Vakit Çubuğu" data-caption-en="Prayer Alerts &amp; Persistent Bar">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/03-bildirimler.webp" alt="Bildirim Ayarları" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">03</span>
-            <span data-i18n="tr">Bildirim Ayarları</span>
-            <span data-i18n="en">Notification Settings</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/04-widgetlar.webp" data-caption-tr="Ana Ekran Widget'ları (2×2 ve 5×2)" data-caption-en="Home Screen Widgets (2×2 &amp; 5×2)">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/04-widgetlar.webp" alt="Ana Ekran Widget'ları" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">04</span>
-            <span data-i18n="tr">Ana Ekran Widget'ları</span>
-            <span data-i18n="en">Home Widgets</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/05-kuran-ana.webp" data-caption-tr="Kur'an-ı Kerim: Hatim, Cüz ve Sesli Okuma" data-caption-en="Noble Quran: Hatim, Juz &amp; Audio">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/05-kuran-ana.webp" alt="Kur'an-ı Kerim Ana Ekran" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">05</span>
-            <span data-i18n="tr">Kur'an &amp; Hatim</span>
-            <span data-i18n="en">Quran &amp; Hatim</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" data-caption-tr="Mushaf Sayfa Okuyucu (Doğal Mushaf Sarısı)" data-caption-en="Mushaf Page Reader">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" alt="Mushaf Sayfa Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">06</span>
-            <span data-i18n="tr">Mushaf Okuma</span>
-            <span data-i18n="en">Mushaf Reader</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/07-kuran-tefsir.webp" data-caption-tr="Tek Dokunuşla Ayet Tefsiri" data-caption-en="One-Tap Verse Tafsir">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/07-kuran-tefsir.webp" alt="Kur'an Ayet Tefsiri" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">07</span>
-            <span data-i18n="tr">Ayet Tefsiri</span>
-            <span data-i18n="en">Verse Tafsir</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/08-hadisler.webp" data-caption-tr="Hadis-i Şerifler: Günün Hadisi ve 7 Ana Konu" data-caption-en="Hadiths: Daily Hadith &amp; Topic Tree">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/08-hadisler.webp" alt="Hadis-i Şerifler" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">08</span>
-            <span data-i18n="tr">Hadis Arşivi</span>
-            <span data-i18n="en">Hadith Archive</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/09-hadis-detay.webp" data-caption-tr="Hadis Metni, Şerh ve Sıhhat Kaynağı" data-caption-en="Hadith Detail, Commentary &amp; Sources">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/09-hadis-detay.webp" alt="Hadis Detay Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">09</span>
-            <span data-i18n="tr">Hadis Detayı &amp; Şerh</span>
-            <span data-i18n="en">Hadith Detail</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/10-kible-pusula.webp" data-caption-tr="Manyetik Parazit Algılamalı Kıble Pusulası" data-caption-en="Qibla Compass with Interference Check">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/10-kible-pusula.webp" alt="Kıble Pusulası" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">10</span>
-            <span data-i18n="tr">Kıble Pusulası</span>
-            <span data-i18n="en">Qibla Compass</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/11-kible-harita.webp" data-caption-tr="Kıble Harita Görünümü (Kâbe Hattı)" data-caption-en="Qibla Map View (Kaaba Line)">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/11-kible-harita.webp" alt="Kıble Harita Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">11</span>
-            <span data-i18n="tr">Kıble Haritası</span>
-            <span data-i18n="en">Qibla Map</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" data-caption-tr="Yakındaki Camiler ve Uygulama İçi Yürüyüş Tarifi" data-caption-en="Nearby Mosques &amp; Walking Directions">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" alt="Yakındaki Camiler" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">12</span>
-            <span data-i18n="tr">Yakındaki Camiler</span>
-            <span data-i18n="en">Nearby Mosques</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/13-esmaul-husna.webp" data-caption-tr="Esmaül Hüsna: Allah'ın 99 Güzel İsmi" data-caption-en="Esmaul Husna: 99 Names of Allah">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/13-esmaul-husna.webp" alt="Esmaül Hüsna Listesi" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">13</span>
-            <span data-i18n="tr">Esmaül Hüsna</span>
-            <span data-i18n="en">99 Names</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/14-esma-zikir.webp" data-caption-tr="Ebced, 33 ve 99 Hedefli Zikir Sayacı" data-caption-en="Dhikr Counter with Ebced, 33 &amp; 99 Targets">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/14-esma-zikir.webp" alt="Esmaül Hüsna Zikir Sayacı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">14</span>
-            <span data-i18n="tr">Zikir Sayacı</span>
-            <span data-i18n="en">Dhikr Counter</span>
-          </figcaption>
-        </figure>
-
-        <figure class="shot-card">
-          <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/15-ayarlar.webp" data-caption-tr="Ayarlar: Tema, Konum, Dil ve Kişiselleştirme" data-caption-en="Settings: Theme, Location &amp; Personalization">
-            <div class="phone-frame">
-              <div class="phone-screen phone-screen-app">
-                <img src="../assets/isra/screenshots/tr/15-ayarlar.webp" alt="Ayarlar Ekranı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-              </div>
-            </div>
-          </button>
-          <figcaption class="shot-caption">
-            <span class="shot-num">15</span>
-            <span data-i18n="tr">Ayarlar</span>
-            <span data-i18n="en">Settings</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 2. Horizontal Swipeable "How to Use" Module Guide -->
-    <section id="how-to-use" aria-labelledby="guide-heading">
-      <div class="section-header">
-        <h2 class="section-title" id="guide-heading">
-          <span data-i18n="tr">Nasıl Kullanırız?</span>
-          <span data-i18n="en">How to Use Isra</span>
-        </h2>
-        <div class="carousel-controls">
-          <button type="button" class="carousel-btn" id="guide-prev" aria-label="Previous module">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-          </button>
-          <span class="carousel-counter" id="guide-counter">1 / 8</span>
-          <button type="button" class="carousel-btn" id="guide-next" aria-label="Next module">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <div class="guide-shell">
-        <div class="guide-toolbar">
-          <div class="guide-tabs" role="tablist" aria-label="App modules">
-            <button type="button" class="guide-tab" role="tab" aria-selected="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span data-i18n="tr">1. Vakitler</span><span data-i18n="en">1. Prayer Times</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-              <span data-i18n="tr">2. Bildirim &amp; Widget</span><span data-i18n="en">2. Alerts &amp; Widgets</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-              <span data-i18n="tr">3. Kur'an &amp; Hatim</span><span data-i18n="en">3. Quran &amp; Hatim</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              <span data-i18n="tr">4. Mushaf &amp; Tefsir</span><span data-i18n="en">4. Mushaf &amp; Tafsir</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-              <span data-i18n="tr">5. Hadisler</span><span data-i18n="en">5. Hadiths</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-              <span data-i18n="tr">6. Kıble</span><span data-i18n="en">6. Qibla</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span data-i18n="tr">7. Camiler</span><span data-i18n="en">7. Mosques</span>
-            </button>
-            <button type="button" class="guide-tab" role="tab" aria-selected="false">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <span data-i18n="tr">8. Esma &amp; Ayarlar</span><span data-i18n="en">8. 99 Names &amp; Settings</span>
-            </button>
-          </div>
-          <div class="guide-progress" aria-hidden="true">
-            <div class="guide-progress-fill" id="guide-progress-fill"></div>
-          </div>
-        </div>
-
-        <div class="guide-track" id="guide-track">
-          <!-- Module 1 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" data-caption-tr="Namaz Vakitleri ve Yörünge Sayacı" data-caption-en="Prayer Times &amp; Orbital Countdown">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" alt="Namaz Vakitleri" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 01 / 08</span>
-                  <span class="badge">Çevrimdışı Hesaplama</span>
-                </div>
-                <h3>Namaz Vakitleri, Yörünge Sayacı ve Takvim</h3>
-                <p class="guide-intro">
-                  Bulunduğunuz şehrin günlük 6 vaktini, nafile pencerelerini (İşrak, Duha, Evvabin, Teheccüd) ve Hicrî tarihi tek bakışta takip edin.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>İlk kurulumda GPS izniyle veya <strong>Ayarlar &gt; Konum Ayarları &gt; Yeni Konum Ekle</strong> üzerinden il/ilçe seçerek konumunuzu ekleyin (10 konuma kadar kaydedebilirsiniz).</span></li>
-                  <li><span class="step-num">2</span><span>Konum çubuğundaki <strong>⇄</strong> simgesiyle kayıtlı şehirler arasında hızlıca geçiş yapın; üstteki tarih şeridine dokunarak <strong>Vakit Takvimi</strong>ni açın.</span></li>
-                  <li><span class="step-num">3</span><span>Takvim içinden <strong>Haftalık</strong>, <strong>Aylık</strong> veya 180 güne kadar özel tarih aralığı görüntüleyin ve kandil/özel dini günleri inceleyin.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Ana vakit listesindeki herhangi bir vakit satırına dokunarak o vaktin bildirimini ve ezan sesini anında düzenleyebilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 01 / 08</span>
-                  <span class="badge">Offline Engine</span>
-                </div>
-                <h3>Prayer Times, Orbital Countdown &amp; Calendar</h3>
-                <p class="guide-intro">
-                  Follow all 6 daily prayer times, nafl windows (Ishraq, Duha, Awwabin, Tahajjud), and the Hijri date on a live orbital dial.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Set your city via GPS or manually under <strong>Settings &gt; Location Settings &gt; Add Location Manually</strong> (save up to 10 locations).</span></li>
-                  <li><span class="step-num">2</span><span>Use the quick-switch <strong>⇄</strong> button on the location bar to toggle saved cities, or tap the date strip to open the full <strong>Prayer Calendar</strong>.</span></li>
-                  <li><span class="step-num">3</span><span>Switch between <strong>Weekly</strong>, <strong>Monthly</strong>, or custom date ranges up to 180 days with Islamic special day badges.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Tap any prayer row on the main screen to jump directly into that prayer's alert and sound settings.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 2 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/03-bildirimler.webp" data-caption-tr="Bildirim Ayarları ve Sabit Vakit Çubuğu" data-caption-en="Notification Settings &amp; Persistent Bar">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/03-bildirimler.webp" alt="Bildirim Ayarları" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 02 / 08</span>
-                  <span class="badge">Sabit Çubuk &amp; Widget</span>
-                </div>
-                <h3>Akıllı Bildirimler ve Ana Ekran Widget'ları</h3>
-                <p class="guide-intro">
-                  Her vakit için vaktinde veya vaktinden önce özel ezan/uyarı sesi ayarlayın; bildirim panelinde ve ana ekranda canlı geri sayım görün.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span><strong>Ayarlar &gt; Bildirim Ayarları</strong> bölümünden <strong>Sabit Vakit Bildirimi</strong>ni açtığınızda bildirim panelinde günün 6 vakti ve durum çubuğunda kalan dakika sayacı görünür.</span></li>
-                  <li><span class="step-num">2</span><span>İmsak'tan Yatsı'ya her vakit kartında <strong>Vaktinde Bildirim</strong> ve <strong>Vaktinden Önce Bildirim</strong> (örn. 45 dk önce) ile farklı sesler seçin.</span></li>
-                  <li><span class="step-num">3</span><span><strong>Ayarlar &gt; Ana Ekran Widget'ları</strong> sayfasından <strong>2×2 Dairesel Vakit</strong> veya <strong>5×2 Geniş Takvim</strong> widget'ını tek dokunuşla ana ekranınıza sabitleyin.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Bildirimlerin gecikmemesi için karttaki <em>Arka Plan ve Pil Kısıtlaması</em> bölümünden İsra için pil kısıtlamasını "Kısıtlanmamış" yapın.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 02 / 08</span>
-                  <span class="badge">Persistent Bar &amp; Widgets</span>
-                </div>
-                <h3>Smart Alerts &amp; Home Screen Widgets</h3>
-                <p class="guide-intro">
-                  Configure per-prayer on-time and pre-prayer adhan sounds, plus a live persistent notification and adaptive Android widgets.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Enable <strong>Persistent Notification</strong> under <strong>Settings &gt; Notification Settings</strong> to keep all 6 daily times and a live countdown pinned in your shade.</span></li>
-                  <li><span class="step-num">2</span><span>Expand any prayer card to enable <strong>On-Time</strong> or <strong>Pre-Prayer</strong> alerts with custom adhan audio or system ringtones.</span></li>
-                  <li><span class="step-num">3</span><span>Open <strong>Settings &gt; Home Screen Widgets</strong> and tap <strong>+ Add</strong> to pin the <strong>2×2 Circular</strong> or <strong>5×2 Wide Calendar</strong> widget.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Set battery optimization to "Unrestricted" right from Notification Settings for rock-solid exact alarm delivery.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 3 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/05-kuran-ana.webp" data-caption-tr="Kur'an-ı Kerim: Hatim, Cüz ve Sesli Okuma" data-caption-en="Noble Quran: Hatim, Juz &amp; Audio">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/05-kuran-ana.webp" alt="Kur'an Ana Sayfa" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 03 / 08</span>
-                  <span class="badge">Hatim &amp; Sesli Kur'an</span>
-                </div>
-                <h3>Kur'an-ı Kerim, Hatim/Cüz Takibi ve Arama</h3>
-                <p class="guide-intro">
-                  Birden fazla hatmi ve aldığınız cüzleri aynı anda takip edin; kaldığınız ayetten kesintisiz sesli dinlemeye devam edin.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Üstteki <strong>Hatimler | Cüzlerim</strong> sekmelerinden ve <strong>+</strong> düğmesinden yeni hatim başlatın veya 1–30. cüzlerden aldıklarınızı takibe alın.</span></li>
-                  <li><span class="step-num">2</span><span><strong>Kur'an Dinlemeye Başla</strong> kartıyla ana sesli okuma oturumunuzu başlatın; istediğiniz okuyucuyu seçip sureleri çevrimdışı indirin.</span></li>
-                  <li><span class="step-num">3</span><span><strong>Sure Listesi</strong> (Mushaf/Alfabetik/Nüzul sıralama), <strong>Hızlı Git</strong> (sure/ayet/sayfa/cüz), <strong>Ayet Ara</strong> (meal içi kelime arama), <strong>Hatim Duası</strong> ve <strong>Secde Ayetleri</strong>ne tek dokunuşla ulaşın.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Tamamladığınız hatim ve cüzlerin başlangıç/bitiş tarihlerini üstteki saat (Geçmiş) simgesinden görüntüleyebilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 03 / 08</span>
-                  <span class="badge">Hatim &amp; Audio</span>
-                </div>
-                <h3>Noble Quran, Hatim/Juz Tracking &amp; Search</h3>
-                <p class="guide-intro">
-                  Track multiple Hatims and personal Juz assignments simultaneously, and resume your audio recitation right where you left off.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Switch between <strong>Hatims | My Juz</strong> at the top and tap <strong>+</strong> to start a new Hatim or mark specific Juz 1–30 as active.</span></li>
-                  <li><span class="step-num">2</span><span>Use the <strong>Audio Quran</strong> card to stream or permanently download surahs for offline listening across reciters.</span></li>
-                  <li><span class="step-num">3</span><span>Browse the <strong>Surah Index</strong> (Mushaf/Alphabetical/Revelation order), <strong>Quick Jump</strong>, <strong>Verse Search</strong>, <strong>Hatim Dua</strong>, and <strong>Sajda Verses</strong>.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Tap the history icon next to + to review completed Hatims and Juz with start and finish dates.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 4 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" data-caption-tr="Mushaf Sayfa Okuyucu ve Tefsir" data-caption-en="Mushaf Reader &amp; Verse Tafsir">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" alt="Mushaf Sayfa Okuma" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 04 / 08</span>
-                  <span class="badge">Kelime Takipli Okuma</span>
-                </div>
-                <h3>Mushaf Görünümü, Kelime Takibi ve Tefsir</h3>
-                <p class="guide-intro">
-                  Klasik sağdan sola (RTL) Mushaf sayfa düzeninde Arapça, Arapça + Meal veya sadece Meal görünümüyle okuyun.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Sayfaları sağdan sola çevirerek okuyun; iki parmağınızla yakınlaştırıp uzaklaştırarak yazı boyutunu rahatça ayarlayın.</span></li>
-                  <li><span class="step-num">2</span><span>Herhangi bir ayete basılı tutarak açılan menüden <strong>Dinle</strong> (kelime-harf vurgulu takip), <strong>Tefsir</strong> (El-Muhtasar / Elmalılı), <strong>Kaydet</strong> veya <strong>Paylaş</strong> seçeneklerini kullanın.</span></li>
-                  <li><span class="step-num">3</span><span>Alt çubuktaki <strong>Ayarlar</strong> düğmesinden Mushaf arka plan rengini, 3 farklı Arapça yazı tipini ve çevrimdışı meal/tefsir paketlerini yönetin.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Sayfaya bir kez dokunduğunuzda açılan <strong>İşaretle</strong> düğmesiyle önemli sayfaları yer imlerinize ekleyebilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 04 / 08</span>
-                  <span class="badge">Word-Synced Reading</span>
-                </div>
-                <h3>Mushaf Reader, Word Follow-Along &amp; Tafsir</h3>
-                <p class="guide-intro">
-                  Read in authentic right-to-left Mushaf pages with Arabic, Arabic + Translation, or Translation-only layouts.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Swipe right-to-left across pages and pinch-to-zoom anytime to adjust Arabic text size smoothly.</span></li>
-                  <li><span class="step-num">2</span><span>Long-press any verse to <strong>Listen</strong> (with live word-by-word highlight), read <strong>Tafsir</strong>, <strong>Save</strong> verses, or generate a <strong>Share</strong> card.</span></li>
-                  <li><span class="step-num">3</span><span>Tap <strong>Settings</strong> at the bottom of the reader to pick Mushaf paper tint, Arabic font families, and offline translation/tafsir packs.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Tap the page once to reveal the <strong>Bookmark</strong> button and save pages for quick return later.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 5 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/08-hadisler.webp" data-caption-tr="Hadis-i Şerifler ve Kategoriler" data-caption-en="Hadiths &amp; Category Tree">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/08-hadisler.webp" alt="Hadis-i Şerifler" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 05 / 08</span>
-                  <span class="badge">2150+ Sahih Hadis</span>
-                </div>
-                <h3>Hadis-i Şerifler, Şerh ve Konu Arama</h3>
-                <p class="guide-intro">
-                  433 alt kategoriye ayrılmış 2150+ sahih hadisi şerhleri, çıkarılan hükümleri ve Arapça asıllarıyla çevrimdışı okuyun.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Her gün yenilenen <strong>Günün Hadisi</strong> kartını okuyun veya <strong>Paylaş</strong> ile görsel kart oluşturun.</span></li>
-                  <li><span class="step-num">2</span><span>Arama çubuğundan hadis metni, konu başlığı veya doğrudan numara (örn. <code>#8293</code>) ile anında arama yapın.</span></li>
-                  <li><span class="step-num">3</span><span>Hadis detay ekranında Arapça metni ve <strong>Hadis Şerhi</strong>ni inceleyin; alt çubuktan <strong>Kaydet</strong> veya <strong>Sonra Oku</strong> listelerine ekleyin.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> <em>Ayarlar &gt; Hadis Ayarları</em> üzerinden uygulama dilinden bağımsız olarak Türkçe veya İngilizce hadis paketi indirebilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 05 / 08</span>
-                  <span class="badge">2,150+ Hadiths</span>
-                </div>
-                <h3>Authentic Hadiths, Commentary &amp; Search</h3>
-                <p class="guide-intro">
-                  Explore 2,150+ categorized hadiths across 433 subtopics offline, complete with Arabic text, commentary, and authenticity grading.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Read the daily refreshed <strong>Hadith of the Day</strong> card or share it as a formatted image card.</span></li>
-                  <li><span class="step-num">2</span><span>Search across category titles, Arabic or translated text, and exact hadith IDs (e.g. <code>#8293</code>).</span></li>
-                  <li><span class="step-num">3</span><span>Open any hadith to expand <strong>Arabic Text</strong> and <strong>Commentary</strong>, and use <strong>Save</strong> or <strong>Read Later</strong> lists.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Download or switch Turkish/English Hadith packs independently of your app UI language under <em>Settings &gt; Hadith Settings</em>.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 6 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/10-kible-pusula.webp" data-caption-tr="Kıble Pusulası ve Kâbe Mesafesi" data-caption-en="Qibla Compass &amp; Kaaba Distance">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/10-kible-pusula.webp" alt="Kıble Pusulası" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 06 / 08</span>
-                  <span class="badge">Pusula &amp; Harita</span>
-                </div>
-                <h3>Kıble Pusulası ve Harita Görünümü</h3>
-                <p class="guide-intro">
-                  <strong>Araçlar &gt; Kıble Pusulası</strong> üzerinden Kâbe yönünü, gerçek manyetik sapma düzeltmesi ve Kâbe mesafesiyle birlikte görün.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Telefonu yere paralel tutun ve yönlendirme okunu takip ederek cihazı kıble derecesine hizalayın; yön doğrulandığında yeşil onay görünür.</span></li>
-                  <li><span class="step-num">2</span><span>Üstte manyetik parazit veya düşük kalibrasyon uyarısı (<strong>µT</strong>) çıkarsa rozete dokunup 8 çizme kalibrasyon rehberini uygulayın.</span></li>
-                  <li><span class="step-num">3</span><span>Manyetik ortamda emin olmak için <strong>Harita</strong> sekmesine geçin; haritadaki binalar ve sokaklarla kıble çizgisini görsel olarak doğrulayın.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Harita modunda sağdaki katman düğmesiyle <em>Uydu</em> görünümüne geçebilir, yön kilidiyle haritayı cihazla döndürebilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 06 / 08</span>
-                  <span class="badge">Compass &amp; Map</span>
-                </div>
-                <h3>Qibla Compass &amp; Map Verification</h3>
-                <p class="guide-intro">
-                  Open <strong>Tools &gt; Qibla Compass</strong> to view the exact Kaaba bearing with geomagnetic declination correction and distance.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Hold your phone flat and follow the on-screen turn prompt until the indicator locks green onto the Qibla direction.</span></li>
-                  <li><span class="step-num">2</span><span>If magnetic interference (µT) or low accuracy is detected, tap the status pill for the live figure-8 calibration guide.</span></li>
-                  <li><span class="step-num">3</span><span>Switch to the <strong>Map</strong> tab anytime to verify the great-circle Qibla line against real streets and buildings.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> In Map mode, toggle <em>Satellite</em> imagery or switch between Heading-Up and North-Up orientation.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 7 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" data-caption-tr="Yakındaki Camiler ve Yürüyüş Tarifi" data-caption-en="Nearby Mosques &amp; Walking Directions">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" alt="Yakındaki Camiler" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 07 / 08</span>
-                  <span class="badge">Canlı Harita &amp; Rota</span>
-                </div>
-                <h3>Yakındaki Camiler ve Yürüyüş Tarifi</h3>
-                <p class="guide-intro">
-                  <strong>Araçlar &gt; Yakındaki Camiler</strong> sayfasıyla çevrenizdeki camileri mesafe sırasına göre listeleyin ve adım adım yürüyün.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Harita canlı GPS konumunuzu (veya GPS kapalıysa kayıtlı konumunuzu) kullanarak çevredeki tüm camileri otomatik bulur.</span></li>
-                  <li><span class="step-num">2</span><span>Alttaki çekmeceyi yukarı kaydırarak cami adlarını, adreslerini ve metre/kilometre bazlı mesafeleri inceleyin.</span></li>
-                  <li><span class="step-num">3</span><span>Bir camiyi seçip <strong>Yürüyüş Tarifini Başlat</strong> düğmesine dokunun; uygulamadan çıkmadan canlı adım adım yönlendirme alın.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Dilerseniz aynı panel içinden tek dokunuşla rotayı harici olarak Google Maps'te de açabilirsiniz.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 07 / 08</span>
-                  <span class="badge">Live Map &amp; Routing</span>
-                </div>
-                <h3>Nearby Mosques &amp; In-App Walking Guide</h3>
-                <p class="guide-intro">
-                  Find mosques around your live GPS or saved location under <strong>Tools &gt; Nearby Mosques</strong>, sorted by distance.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>The map automatically discovers surrounding mosques on standard or satellite layers with live distance badges.</span></li>
-                  <li><span class="step-num">2</span><span>Drag the bottom glass sheet upward to browse mosque names, addresses, and exact distances.</span></li>
-                  <li><span class="step-num">3</span><span>Select any mosque and tap <strong>Start Walking Directions</strong> for turn-by-turn navigation directly inside Isra.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> Need external driving directions? Tap the <em>Google Maps</em> button right inside the mosque sheet.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Module 8 -->
-          <article class="guide-slide">
-            <div class="guide-shot-wrap">
-              <button type="button" class="shot-trigger" data-lightbox-src="../assets/isra/screenshots/tr/14-esma-zikir.webp" data-caption-tr="Esmaül Hüsna ve Zikir Sayacı" data-caption-en="Esmaul Husna &amp; Dhikr Counter">
-                <div class="phone-frame">
-                  <div class="phone-screen phone-screen-app">
-                    <img src="../assets/isra/screenshots/tr/14-esma-zikir.webp" alt="Esmaül Hüsna Zikir Sayacı" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
-                  </div>
-                </div>
-              </button>
-            </div>
-            <div class="guide-content">
-              <div data-i18n="tr">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Modül 08 / 08</span>
-                  <span class="badge">Esmaül Hüsna &amp; Tema</span>
-                </div>
-                <h3>Esmaül Hüsna Zikir Sayacı ve Kişiselleştirme</h3>
-                <p class="guide-intro">
-                  99 güzel ismi anlamları, faziletleri ve Kur'an ayet referanslarıyla öğrenin; uygulamayı kendi zevkinize göre özelleştirin.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span><strong>Araçlar &gt; Esmaül Hüsna</strong> içinden bir isim seçin; zikir küresine dokunarak <strong>Ebced</strong>, <strong>33</strong>, <strong>99</strong> veya <strong>Serbest</strong> hedefle zikredin.</span></li>
-                  <li><span class="step-num">2</span><span>İsim detayının altındaki <strong>Kur'an'da Geçtiği Ayetler</strong> etiketlerine dokunarak doğrudan Mushaf'ta o ayete gidin.</span></li>
-                  <li><span class="step-num">3</span><span><strong>Ayarlar</strong> sekmesinden Aydınlık/Karanlık/Otomatik (Güneş–Akşam) modunu, 5 tema rengini, Hicrî takvim yöntemini ve tanıtım turlarını yönetin.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>İpucu:</strong> Tüm zikir sayımlarınız, favori isimleriniz ve tema tercihleriniz yalnızca kendi cihazınızda güvenle saklanır.</span>
-                </div>
-              </div>
-              <div data-i18n="en">
-                <div class="guide-badge-row">
-                  <span class="guide-module-pill">Module 08 / 08</span>
-                  <span class="badge">99 Names &amp; Themes</span>
-                </div>
-                <h3>99 Names Dhikr Counter &amp; Personalization</h3>
-                <p class="guide-intro">
-                  Reflect on the 99 Beautiful Names with virtues and Quranic verse links, and tailor Isra's look and feel to your preference.
-                </p>
-                <ol class="guide-steps">
-                  <li><span class="step-num">1</span><span>Open <strong>Tools &gt; Esmaul Husna</strong>, pick a name, and tap the orbital sphere using <strong>Ebced</strong>, <strong>33</strong>, <strong>99</strong>, or <strong>Free</strong> goals.</span></li>
-                  <li><span class="step-num">2</span><span>Tap any <strong>Quran Reference</strong> chip below a name to jump straight to that verse in the Mushaf reader.</span></li>
-                  <li><span class="step-num">3</span><span>Use <strong>Settings</strong> to configure Light/Dark/Auto (Sunrise–Maghrib) theme, 5 accent palettes, Hijri method, and replayable Feature Tours.</span></li>
-                </ol>
-                <div class="guide-tip">
-                  <span><strong>Tip:</strong> All dhikr counts, favorites, and personal preferences stay 100% on your device.</span>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <p class="guide-swipe-hint">
-          <span data-i18n="tr">&larr; Kartları sola/sağa kaydırarak veya üstteki modül başlıklarına dokunarak gezebilirsiniz &rarr;</span>
-          <span data-i18n="en">&larr; Swipe cards horizontally or tap the module pills above to jump between sections &rarr;</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- 3. Core Highlights -->
-    <section class="card">
-      <div data-i18n="tr">
-        <h2>Temel Özellikler</h2>
-        <ul class="checklist">
-          <li>Çevrimdışı astronomik hesaplama ile günlük, haftalık, aylık ve 180 güne kadar özel tarih aralığı namaz vakitleri, canlı yörünge geri sayımı ve 10 adede kadar kayıtlı konum desteği.</li>
-          <li>Mushaf sayfa düzeninde Kur'an-ı Kerim okuyucu (Arapça, Arapça + Meal, Meal), kelime takipli sesli okuma, çevrimdışı meal/tefsir paketleri, Hatim ve 1–30. Cüz ilerleme takibi.</li>
-          <li>Uygulama dilinden bağımsız indirilebilir Türkçe/İngilizce dil paketleriyle 2150+ sahih Hadis arşivi, günün ayeti/hadisi/ismi ve kaydetme listeleri.</li>
-          <li>Vakit bazlı ve vakit öncesi ezan/uyarı bildirimleri, bildirim panelinde sabit vakit görünümü, Android ana ekran widget'ları (2×2 &amp; 5×2), Kıble pusulası/haritası, Yakındaki Camiler ve Esmaül Hüsna.</li>
-        </ul>
-      </div>
-      <div data-i18n="en">
-        <h2>Core Highlights</h2>
-        <ul class="checklist">
-          <li>Offline astronomical prayer time calculation with daily, weekly, monthly, and custom date-range calendars (up to 180 days), live orbital countdown, and up to 10 saved locations.</li>
-          <li>Mushaf-style page-by-page Quran reader (Arabic, Arabic + Translation, Translation-only) with word-synced audio recitation, offline translations &amp; tafsir, Hatim, and 1–30 Juz tracking.</li>
-          <li>Offline categorized Hadith archive (2,150+ hadiths) with downloadable TR/EN language packs independent of app language, daily verse/hadith/name cards, and Saved / Read Later lists.</li>
-          <li>Per-prayer on-time and pre-prayer alerts, persistent live countdown notification, Android home screen widgets (2×2 &amp; 5×2), Qibla compass/map, Nearby Mosques, and 99 Names dhikr counter.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 4. Legal & Support Links -->
-    <div class="grid-3">
-      <a class="card card-link" href="./privacy/">
-        <div data-i18n="tr">
-          <h2>Gizlilik Politikası</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            Cihaz içi konum ve pusula işleme, yerel veri depolama, bildirimler ve çevrimdışı içerik indirmeleri.
-          </p>
-        </div>
-        <div data-i18n="en">
-          <h2>Privacy Policy</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            On-device location &amp; compass processing, local storage, notifications, and offline pack downloads.
-          </p>
-        </div>
-      </a>
-
-      <a class="card card-link" href="./terms/">
-        <div data-i18n="tr">
-          <h2>Kullanım Koşulları</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            Astronomik vakit hesaplama altyapısı, doğrulama tavsiyesi, dini metin kaynakları ve kullanım şartları.
-          </p>
-        </div>
-        <div data-i18n="en">
-          <h2>Terms of Use</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            Astronomical prayer calculation, verification notice, religious text sources, and service terms.
-          </p>
-        </div>
-      </a>
-
-      <a class="card card-link" href="./support/">
-        <div data-i18n="tr">
-          <h2>Destek &amp; SSS</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            Bildirim zamanlaması, ana ekran widget'ları, çevrimdışı meal/hadis paketleri ve sıkça sorulan sorular.
-          </p>
-        </div>
-        <div data-i18n="en">
-          <h2>Support &amp; FAQ</h2>
-          <p class="lead" style="font-size: 0.94rem;">
-            Notification timing, home screen widgets, offline Quran/Hadith packs, and frequently asked questions.
-          </p>
-        </div>
-      </a>
-    </div>
-
-    <!-- 5. Isra Community & Social Media -->
-    <section class="social-section" id="community" aria-labelledby="isra-community-heading">
-      <div class="section-header">
-        <h2 class="section-title" id="isra-community-heading">
-          <span data-i18n="tr">Bizi Takip Edin</span>
-          <span data-i18n="en">Follow Isra</span>
-        </h2>
-      </div>
-
-      <div class="social-grid">
-        <a class="social-card" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer">
-          <div class="social-card-left">
-            <span class="social-icon-box social-icon-box-ig" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </span>
-            <div class="social-card-body">
-              <div data-i18n="tr">
-                <h3>Instagram</h3>
-                <p>İsra paylaşımları, yeni sürüm duyuruları ve günlük içerikler için takip edin.</p>
-              </div>
-              <div data-i18n="en">
-                <h3>Instagram</h3>
-                <p>Follow for Isra updates, new release announcements, and daily highlights.</p>
-              </div>
-              <span class="social-handle">@israprayertimes</span>
-            </div>
-          </div>
-          <span class="social-arrow" aria-hidden="true">&rarr;</span>
         </a>
 
-        <button type="button" class="social-card" data-social="youtube">
-          <div class="social-card-left">
-            <span class="social-icon-box social-icon-box-yt" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
-            </span>
-            <div class="social-card-body">
-              <div data-i18n="tr">
-                <h3>YouTube <span class="soon-badge">Yakında</span></h3>
-                <p>İsra tanıtım videoları, kullanım rehberleri ve güncelleme özetleri çok yakında.</p>
-              </div>
-              <div data-i18n="en">
-                <h3>YouTube <span class="soon-badge">Coming Soon</span></h3>
-                <p>Isra walkthroughs, feature guides, and release showcases coming soon.</p>
-              </div>
-              <span class="social-handle">
-                <span data-i18n="tr">Çok yakında yayında</span>
-                <span data-i18n="en">Launching soon</span>
-              </span>
-            </div>
+        <a class="card card-link" href="./terms/">
+          <div data-i18n="tr">
+            <h2>Kullanım Koşulları</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              Astronomik vakit hesaplama altyapısı, doğrulama tavsiyesi, dini
+              metin kaynakları ve kullanım şartları.
+            </p>
           </div>
-          <span class="social-arrow" aria-hidden="true">&rarr;</span>
-        </button>
-      </div>
-    </section>
-  </main>
+          <div data-i18n="en">
+            <h2>Terms of Use</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              Astronomical prayer calculation, verification notice, religious
+              text sources, and service terms.
+            </p>
+          </div>
+        </a>
 
-  <!-- Fullscreen Screenshot Lightbox -->
-  <div class="lightbox" id="isra-lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
-    <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
-    <div class="lightbox-dialog">
-      <div class="lightbox-stage">
-        <button type="button" class="carousel-btn" data-lb-prev aria-label="Previous screenshot">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <img class="lightbox-img" src="" alt="">
-        <button type="button" class="carousel-btn" data-lb-next aria-label="Next screenshot">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
+        <a class="card card-link" href="./support/">
+          <div data-i18n="tr">
+            <h2>Destek &amp; SSS</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              Bildirim zamanlaması, ana ekran widget'ları, çevrimdışı meal/hadis
+              paketleri ve sıkça sorulan sorular.
+            </p>
+          </div>
+          <div data-i18n="en">
+            <h2>Support &amp; FAQ</h2>
+            <p class="lead" style="font-size: 0.94rem">
+              Notification timing, home screen widgets, offline Quran/Hadith
+              packs, and frequently asked questions.
+            </p>
+          </div>
+        </a>
       </div>
-      <div class="lightbox-meta">
-        <span class="lightbox-caption"></span>
-        <span class="lightbox-count"></span>
-      </div>
-    </div>
-  </div>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <span>&copy; 2026 KabuSoftware &bull; <a href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a></span>
-      <div class="footer-right">
-        <div class="footer-links">
-          <a href="../">KabuSoftware</a>
-          <a href="./privacy/">
-            <span data-i18n="tr">Gizlilik</span>
-            <span data-i18n="en">Privacy</span>
-          </a>
-          <a href="./terms/">
-            <span data-i18n="tr">Koşullar</span>
-            <span data-i18n="en">Terms</span>
-          </a>
-          <a href="./support/">
-            <span data-i18n="tr">Destek</span>
-            <span data-i18n="en">Support</span>
-          </a>
+      <!-- 5. Isra Community & Social Media -->
+      <section
+        class="social-section"
+        id="community"
+        aria-labelledby="isra-community-heading"
+      >
+        <div class="section-header">
+          <h2 class="section-title" id="isra-community-heading">
+            <span data-i18n="tr">Bizi Takip Edin</span>
+            <span data-i18n="en">Follow Isra</span>
+          </h2>
         </div>
-        <div class="footer-social">
-          <a class="footer-social-btn" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer" aria-label="Instagram @israprayertimes" title="Instagram @israprayertimes">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+
+        <div class="social-grid">
+          <a
+            class="social-card"
+            data-social="instagram"
+            href="https://instagram.com/israprayertimes"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="social-card-left">
+              <span
+                class="social-icon-box social-icon-box-ig"
+                aria-hidden="true"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </span>
+              <div class="social-card-body">
+                <div data-i18n="tr">
+                  <h3>Instagram</h3>
+                  <p>
+                    İsra paylaşımları, yeni sürüm duyuruları ve günlük içerikler
+                    için takip edin.
+                  </p>
+                </div>
+                <div data-i18n="en">
+                  <h3>Instagram</h3>
+                  <p>
+                    Follow for Isra updates, new release announcements, and
+                    daily highlights.
+                  </p>
+                </div>
+                <span class="social-handle">@israprayertimes</span>
+              </div>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&rarr;</span>
           </a>
-          <button type="button" class="footer-social-btn" data-social="youtube" aria-label="YouTube (Coming Soon)" title="YouTube (Yakında)">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+
+          <button type="button" class="social-card" data-social="youtube">
+            <div class="social-card-left">
+              <span
+                class="social-icon-box social-icon-box-yt"
+                aria-hidden="true"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"
+                  />
+                </svg>
+              </span>
+              <div class="social-card-body">
+                <div data-i18n="tr">
+                  <h3>YouTube <span class="soon-badge">Yakında</span></h3>
+                  <p>
+                    İsra tanıtım videoları, kullanım rehberleri ve güncelleme
+                    özetleri çok yakında.
+                  </p>
+                </div>
+                <div data-i18n="en">
+                  <h3>YouTube <span class="soon-badge">Coming Soon</span></h3>
+                  <p>
+                    Isra walkthroughs, feature guides, and release showcases
+                    coming soon.
+                  </p>
+                </div>
+                <span class="social-handle">
+                  <span data-i18n="tr">Çok yakında yayında</span>
+                  <span data-i18n="en">Launching soon</span>
+                </span>
+              </div>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&rarr;</span>
           </button>
         </div>
+      </section>
+    </main>
+
+    <!-- Fullscreen Screenshot Lightbox -->
+    <div
+      class="lightbox"
+      id="isra-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Screenshot viewer"
+      hidden
+    >
+      <button type="button" class="lightbox-close" aria-label="Close">
+        &times;
+      </button>
+      <div class="lightbox-dialog">
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            class="carousel-btn"
+            data-lb-prev
+            aria-label="Previous screenshot"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <img class="lightbox-img" src="" alt="" />
+          <button
+            type="button"
+            class="carousel-btn"
+            data-lb-next
+            aria-label="Next screenshot"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+        <div class="lightbox-meta">
+          <span class="lightbox-caption"></span>
+          <span class="lightbox-count"></span>
+        </div>
       </div>
     </div>
-  </footer>
-</body>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span
+          >&copy; 2026 KabuSoftware &bull;
+          <a href="mailto:kabusoftware@gmail.com"
+            >kabusoftware@gmail.com</a
+          ></span
+        >
+        <div class="footer-right">
+          <div class="footer-links">
+            <a href="../">KabuSoftware</a>
+            <a href="./privacy/">
+              <span data-i18n="tr">Gizlilik</span>
+              <span data-i18n="en">Privacy</span>
+            </a>
+            <a href="./terms/">
+              <span data-i18n="tr">Koşullar</span>
+              <span data-i18n="en">Terms</span>
+            </a>
+            <a href="./support/">
+              <span data-i18n="tr">Destek</span>
+              <span data-i18n="en">Support</span>
+            </a>
+          </div>
+          <div class="footer-social">
+            <a
+              class="footer-social-btn"
+              data-social="instagram"
+              href="https://instagram.com/israprayertimes"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @israprayertimes"
+              title="Instagram @israprayertimes"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              class="footer-social-btn"
+              data-social="youtube"
+              aria-label="YouTube (Coming Soon)"
+              title="YouTube (Yakında)"
+            >
+              <svg
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

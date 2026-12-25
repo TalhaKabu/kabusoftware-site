@@ -27,13 +27,10 @@
   grid-template-columns: minmax(220px, 270px) minmax(0, 1fr);
   gap: 28px;
   align-items: center;
-  background:
-    radial-gradient(420px 260px at 15% 50%, rgba(143, 158, 107, 0.14), transparent 72%),
-    linear-gradient(155deg, #141812 0%, #0C0E0B 100%);
-  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 26px;
-  box-shadow: var(--shadow-sm);
   margin-bottom: 28px;
 }
 
@@ -47,13 +44,10 @@
   position: relative;
   padding: 7px;
   border-radius: 30px;
-  background: linear-gradient(155deg, #2D3228 0%, #111410 48%, #22271E 100%);
-  border: 1px solid rgba(214, 205, 184, 0.20);
-  box-shadow:
-    0 20px 44px rgba(0, 0, 0, 0.68),
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.5);
-  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), border-color 0.15s ease-out;
 }
 
 .phone-frame::before {
@@ -139,21 +133,22 @@
   width: 58px;
   height: 58px;
   border-radius: 999px;
-  border: 1px solid rgba(214, 205, 184, 0.55);
-  background: linear-gradient(135deg, #B2C091 0%, #8F9E6B 100%);
-  color: #0D1109;
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   margin-bottom: 12px;
-  box-shadow: 0 10px 28px rgba(143, 158, 107, 0.42);
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.15s ease-out, background-color 0.15s ease-out, color 0.15s ease-out;
 }
 
 .promo-play-btn:hover {
-  transform: scale(1.06);
-  box-shadow: 0 14px 32px rgba(143, 158, 107, 0.55);
+  transform: scale(1.05);
+  background: var(--primary-container);
+  border-color: var(--primary-container);
+  color: var(--on-primary-container);
 }
 
 .promo-status-pill {
@@ -161,11 +156,11 @@
   align-items: center;
   gap: 6px;
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.03em;
-  color: var(--primary-soft-ink);
-  background: rgba(143, 158, 107, 0.18);
-  border: 1px solid rgba(143, 158, 107, 0.36);
+  color: var(--on-secondary-container);
+  background: var(--secondary-container);
+  border: 1px solid var(--border);
   padding: 4px 10px;
   border-radius: 999px;
   margin-bottom: 4px;
@@ -195,7 +190,7 @@
   gap: 9px;
   font-size: 0.87rem;
   color: var(--ink-secondary);
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface-soft);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   padding: 10px 12px;
@@ -310,11 +305,7 @@
 }
 
 .shot-trigger:hover .phone-frame {
-  border-color: var(--border-accent);
-  box-shadow:
-    0 24px 48px rgba(0, 0, 0, 0.78),
-    0 0 0 1px rgba(143, 158, 107, 0.36),
-    0 0 32px rgba(143, 158, 107, 0.16);
+  border-color: var(--primary);
 }
 
 .shot-zoom-hint {
@@ -370,13 +361,10 @@
 
 /* Swipeable Module Guide ("Nasıl Kullanırız?") */
 .guide-shell {
-  background:
-    radial-gradient(560px 260px at 85% 0%, rgba(143, 158, 107, 0.10), transparent 72%),
-    linear-gradient(165deg, rgba(20, 23, 18, 0.92) 0%, rgba(11, 13, 10, 0.97) 100%);
-  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 24px;
-  box-shadow: var(--shadow-sm);
   margin-bottom: 28px;
 }
 
@@ -402,9 +390,9 @@
   justify-content: center;
   gap: 7px;
   border: 1px solid var(--border);
-  background: rgba(214, 205, 184, 0.03);
-  color: var(--ink-muted);
-  font-family: var(--font-display);
+  background: var(--surface-soft);
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
   font-size: 0.8rem;
   font-weight: 600;
   min-height: 40px;
@@ -412,20 +400,19 @@
   border-radius: 12px;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  transition: background-color 0.15s ease-out, color 0.15s ease-out, border-color 0.15s ease-out;
 }
 
 .guide-tab svg {
   flex-shrink: 0;
-  opacity: 0.72;
-  transition: opacity 0.18s ease, color 0.18s ease;
+  opacity: 0.8;
+  transition: opacity 0.15s ease-out, color 0.15s ease-out;
 }
 
 .guide-tab:hover {
-  color: #FFFFFF;
-  background: rgba(214, 205, 184, 0.07);
-  border-color: var(--border-strong);
-  transform: translateY(-1px);
+  color: var(--ink);
+  background: var(--surface-hover);
+  border-color: var(--primary);
 }
 
 .guide-tab:hover svg {
@@ -433,22 +420,21 @@
 }
 
 .guide-tab[aria-selected="true"] {
-  background: linear-gradient(135deg, rgba(143, 158, 107, 0.24) 0%, rgba(107, 121, 76, 0.16) 100%);
-  border-color: rgba(171, 185, 137, 0.50);
-  color: #FFFFFF;
-  box-shadow: 0 4px 16px rgba(143, 158, 107, 0.18);
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
 }
 
 .guide-tab[aria-selected="true"] svg {
   opacity: 1;
-  color: var(--primary-bright);
+  color: var(--on-primary);
 }
 
 .guide-progress {
   width: 100%;
   height: 3px;
   border-radius: 999px;
-  background: rgba(214, 205, 184, 0.08);
+  background: var(--surface-hover);
   overflow: hidden;
 }
 
@@ -456,8 +442,8 @@
   height: 100%;
   width: 12.5%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #8F9E6B 0%, #D6CDB8 100%);
-  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  background: var(--primary);
+  transition: width 0.22s cubic-bezier(0.2, 0, 0, 1);
 }
 
 .guide-track {
@@ -482,9 +468,7 @@
   grid-template-columns: minmax(200px, 248px) minmax(0, 1fr);
   gap: 30px;
   align-items: center;
-  background:
-    radial-gradient(320px 320px at 14% 50%, rgba(143, 158, 107, 0.13), transparent 72%),
-    rgba(14, 17, 12, 0.88);
+  background: var(--surface-soft);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 26px 28px;
@@ -547,28 +531,28 @@
   font-size: 0.91rem;
   color: var(--ink-secondary);
   line-height: 1.55;
-  background: rgba(214, 205, 184, 0.028);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 11px 14px;
-  transition: border-color 0.16s ease, background-color 0.16s ease;
+  transition: border-color 0.15s ease-out, background-color 0.15s ease-out;
 }
 
 .guide-steps li:hover {
-  border-color: var(--border-strong);
-  background: rgba(214, 205, 184, 0.045);
+  border-color: var(--primary);
+  background: var(--surface-hover);
 }
 
 .step-num {
   width: 24px;
   height: 24px;
   border-radius: 8px;
-  background: linear-gradient(135deg, rgba(171, 185, 137, 0.24) 0%, rgba(143, 158, 107, 0.14) 100%);
-  border: 1px solid rgba(143, 158, 107, 0.40);
-  color: var(--primary-bright);
+  background: var(--secondary-container);
+  border: 1px solid var(--border);
+  color: var(--primary);
   font-family: var(--font-display);
   font-size: 0.76rem;
-  font-weight: 800;
+  font-weight: 700;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -581,10 +565,10 @@
   align-items: flex-start;
   gap: 11px;
   font-size: 0.87rem;
-  color: #E7EBD8;
-  background: linear-gradient(135deg, rgba(143, 158, 107, 0.13) 0%, rgba(143, 158, 107, 0.06) 100%);
-  border: 1px solid rgba(143, 158, 107, 0.28);
-  border-left: 3px solid var(--primary-bright);
+  color: var(--on-secondary-container);
+  background: var(--secondary-container);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
   border-radius: 12px;
   padding: 12px 14px;
 }
