@@ -702,7 +702,7 @@ p:last-child {
 /* Section Heading */
 .section-header {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
   margin: 34px 0 16px;
