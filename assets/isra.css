@@ -254,49 +254,34 @@
   text-align: center;
 }
 
-/* Screenshots Horizontal Showcase */
-.screenshots-stage {
-  position: relative;
-  background:
-    radial-gradient(640px 260px at 50% 0%, rgba(143, 158, 107, 0.10), transparent 72%),
-    linear-gradient(165deg, rgba(20, 23, 18, 0.72) 0%, rgba(11, 13, 10, 0.90) 100%);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-lg);
-  padding: 22px 20px 18px;
-  box-shadow: var(--shadow-sm);
-  margin-bottom: 30px;
-}
-
+/* Screenshots Horizontal Showcase (frameless, drag/swipe) */
 .screenshots-track {
   display: flex;
   gap: 18px;
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: x proximity;
   scroll-behavior: smooth;
-  padding: 8px 6px 14px;
+  padding: 8px 2px 14px;
+  margin-bottom: 24px;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.screenshots-track.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.screenshots-track.is-dragging .shot-trigger {
+  cursor: grabbing;
 }
 
 .screenshots-track::-webkit-scrollbar {
   display: none;
-}
-
-.shots-progress {
-  width: 100%;
-  height: 4px;
-  border-radius: 999px;
-  background: rgba(214, 205, 184, 0.08);
-  overflow: hidden;
-  margin-top: 6px;
-}
-
-.shots-progress-fill {
-  height: 100%;
-  width: 18%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #8F9E6B 0%, #D6CDB8 100%);
-  transition: width 0.18s ease, transform 0.18s ease;
 }
 
 .shot-card {
@@ -737,10 +722,6 @@
 
   .promo-highlights {
     grid-template-columns: 1fr;
-  }
-
-  .screenshots-stage {
-    padding: 16px 14px 14px;
   }
 
   .guide-shell {

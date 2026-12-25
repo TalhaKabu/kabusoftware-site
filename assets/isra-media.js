@@ -30,34 +30,56 @@
 
   function initScreenshotsCarousel() {
     var track = document.getElementById("screenshots-track");
-    var prevBtn = document.getElementById("shots-prev");
-    var nextBtn = document.getElementById("shots-next");
-    var progressFill = document.getElementById("shots-progress-fill");
-    if (!track || !prevBtn || !nextBtn) return;
+    if (!track) return;
 
-    function scrollByCard(dir) {
-      var card = track.querySelector(".shot-card");
-      var step = card ? card.getBoundingClientRect().width + 18 : 230;
-      track.scrollBy({ left: dir * step * 2, behavior: "smooth" });
-    }
+    var isDown = false;
+    var startX = 0;
+    var startScrollLeft = 0;
+    var didDrag = false;
 
-    function syncArrows() {
-      var maxScroll = track.scrollWidth - track.clientWidth;
-      prevBtn.disabled = track.scrollLeft <= 4;
-      nextBtn.disabled = track.scrollLeft >= maxScroll - 4;
-      if (progressFill) {
-        var visibleRatio = track.scrollWidth > 0 ? track.clientWidth / track.scrollWidth : 1;
-        var progress = maxScroll > 0 ? track.scrollLeft / maxScroll : 0;
-        var pct = Math.min(100, Math.max(visibleRatio * 100, (visibleRatio + progress * (1 - visibleRatio)) * 100));
-        progressFill.style.width = pct.toFixed(1) + "%";
+    track.addEventListener("mousedown", function (event) {
+      if (event.button !== 0) return;
+      isDown = true;
+      didDrag = false;
+      startX = event.pageX;
+      startScrollLeft = track.scrollLeft;
+      track.classList.add("is-dragging");
+    });
+
+    window.addEventListener("mousemove", function (event) {
+      if (!isDown) return;
+      var dx = event.pageX - startX;
+      if (Math.abs(dx) > 5) {
+        didDrag = true;
+      }
+      if (didDrag) {
+        event.preventDefault();
+        track.scrollLeft = startScrollLeft - dx;
+      }
+    });
+
+    function endDrag() {
+      if (!isDown) return;
+      isDown = false;
+      track.classList.remove("is-dragging");
+      if (didDrag) {
+        window.setTimeout(function () { didDrag = false; }, 40);
       }
     }
 
-    prevBtn.addEventListener("click", function () { scrollByCard(-1); });
-    nextBtn.addEventListener("click", function () { scrollByCard(1); });
-    track.addEventListener("scroll", syncArrows, { passive: true });
-    window.addEventListener("resize", syncArrows);
-    syncArrows();
+    window.addEventListener("mouseup", endDrag);
+    window.addEventListener("blur", endDrag);
+
+    track.addEventListener("click", function (event) {
+      if (didDrag) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    }, true);
+
+    track.addEventListener("dragstart", function (event) {
+      event.preventDefault();
+    });
   }
 
   function initGuideCarousel() {
