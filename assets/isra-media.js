@@ -32,18 +32,25 @@
     var track = document.getElementById("screenshots-track");
     var prevBtn = document.getElementById("shots-prev");
     var nextBtn = document.getElementById("shots-next");
+    var progressFill = document.getElementById("shots-progress-fill");
     if (!track || !prevBtn || !nextBtn) return;
 
     function scrollByCard(dir) {
       var card = track.querySelector(".shot-card");
-      var step = card ? card.getBoundingClientRect().width + 16 : 220;
+      var step = card ? card.getBoundingClientRect().width + 18 : 230;
       track.scrollBy({ left: dir * step * 2, behavior: "smooth" });
     }
 
     function syncArrows() {
-      var maxScroll = track.scrollWidth - track.clientWidth - 4;
+      var maxScroll = track.scrollWidth - track.clientWidth;
       prevBtn.disabled = track.scrollLeft <= 4;
-      nextBtn.disabled = track.scrollLeft >= maxScroll;
+      nextBtn.disabled = track.scrollLeft >= maxScroll - 4;
+      if (progressFill) {
+        var visibleRatio = track.scrollWidth > 0 ? track.clientWidth / track.scrollWidth : 1;
+        var progress = maxScroll > 0 ? track.scrollLeft / maxScroll : 0;
+        var pct = Math.min(100, Math.max(visibleRatio * 100, (visibleRatio + progress * (1 - visibleRatio)) * 100));
+        progressFill.style.width = pct.toFixed(1) + "%";
+      }
     }
 
     prevBtn.addEventListener("click", function () { scrollByCard(-1); });
@@ -61,6 +68,7 @@
     var prevBtn = document.getElementById("guide-prev");
     var nextBtn = document.getElementById("guide-next");
     var counter = document.getElementById("guide-counter");
+    var progressFill = document.getElementById("guide-progress-fill");
     if (!track || !slides.length) return;
 
     var activeIndex = 0;
@@ -89,6 +97,9 @@
       }
       if (counter) {
         counter.textContent = (activeIndex + 1) + " / " + slides.length;
+      }
+      if (progressFill) {
+        progressFill.style.width = (((activeIndex + 1) / slides.length) * 100).toFixed(1) + "%";
       }
       if (prevBtn) prevBtn.disabled = activeIndex === 0;
       if (nextBtn) nextBtn.disabled = activeIndex === slides.length - 1;

@@ -452,6 +452,63 @@ p:last-child {
   gap: 20px;
 }
 
+.hero-app > div {
+  flex: 1;
+  min-width: 0;
+}
+
+/* App-Specific Symmetrical Parameters Grid */
+.app-params {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.app-param {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 11px;
+  border-radius: 10px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.25;
+  background: rgba(214, 205, 184, 0.05);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border);
+}
+
+.app-param svg {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.app-param-trust {
+  background: var(--trust-soft);
+  color: var(--trust-soft-ink);
+  border-color: rgba(143, 158, 107, 0.28);
+}
+
+.app-param-feature {
+  background: rgba(214, 205, 184, 0.065);
+  color: #EAE7DF;
+  border-color: var(--border-strong);
+}
+
+.app-param-pkg {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: rgba(143, 158, 107, 0.08);
+  color: var(--primary-soft-ink);
+  border-color: rgba(143, 158, 107, 0.24);
+  word-break: break-all;
+}
+
 .app-icon {
   width: 68px;
   height: 68px;
@@ -784,9 +841,24 @@ p:last-child {
 }
 
 .hero-app .store-buttons {
-  max-width: 440px;
+  max-width: 480px;
   margin-top: 18px;
   padding-top: 0;
+}
+
+.hero-app .isra-quick-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 480px;
+  margin-top: 12px;
+}
+
+.hero-app .isra-quick-nav .btn {
+  width: 100%;
+  padding: 9px 10px;
+  font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .store-btn {
@@ -974,13 +1046,19 @@ p:last-child {
 }
 
 .social-icon-box-ig {
-  background: linear-gradient(135deg, rgba(214, 205, 184, 0.14) 0%, rgba(143, 158, 107, 0.18) 100%);
-  border-color: rgba(214, 205, 184, 0.28);
+  color: #F4B4C9;
+  background: linear-gradient(135deg, rgba(225, 48, 108, 0.17) 0%, rgba(245, 133, 41, 0.14) 100%);
+  border-color: rgba(225, 48, 108, 0.32);
 }
 
 .social-icon-box-yt {
-  background: rgba(214, 205, 184, 0.08);
-  border-color: rgba(214, 205, 184, 0.20);
+  color: #FF8282;
+  background: rgba(255, 38, 38, 0.12);
+  border-color: rgba(255, 76, 76, 0.28);
+}
+
+.social-card {
+  height: 100%;
 }
 
 .social-card-body h3 {
@@ -1180,6 +1258,48 @@ p:last-child {
 .grid-3 .card,
 .grid-2 .card {
   margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-3 .card > [data-i18n],
+.grid-2 .card > [data-i18n] {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-action-bottom {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.card-actions-stack {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.card-actions-stack .btn {
+  width: 100%;
+}
+
+.card-actions-stack .btn-span-2 {
+  grid-column: 1 / -1;
+}
+
+.btn-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+  max-width: 680px;
+}
+
+.btn-grid-3 .btn {
+  width: 100%;
 }
 
 /* Meta Grid (for legal pages) */
@@ -1239,6 +1359,10 @@ p:last-child {
   color: var(--ink);
   cursor: pointer;
   transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+}
+
+.btn svg {
+  flex-shrink: 0;
 }
 
 .btn:hover {
@@ -1581,6 +1705,18 @@ details.faq-item[open] summary {
   text-decoration: none;
 }
 
+.footer-social-btn[data-social="instagram"]:hover {
+  background: rgba(225, 48, 108, 0.18);
+  border-color: rgba(225, 48, 108, 0.42);
+  color: #F4B4C9;
+}
+
+.footer-social-btn[data-social="youtube"]:hover {
+  background: rgba(255, 38, 38, 0.16);
+  border-color: rgba(255, 76, 76, 0.40);
+  color: #FF8282;
+}
+
 .site-footer a {
   color: var(--ink-secondary);
 }
@@ -1670,8 +1806,13 @@ code {
     gap: 14px;
   }
 
-  .hero-app .store-buttons {
+  .hero-app .store-buttons,
+  .hero-app .isra-quick-nav {
     max-width: 100%;
+  }
+
+  .app-params {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .support-banner {
@@ -1691,14 +1832,72 @@ code {
   }
 }
 
+@media (max-width: 640px) {
+  .header-inner {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 10px 14px;
+  }
+
+  .brand {
+    gap: 0;
+  }
+
+  .brand span {
+    display: none;
+  }
+
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-right {
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .site-nav {
+    gap: 2px;
+    font-size: 0.82rem;
+    flex-wrap: nowrap;
+  }
+
+  .site-nav a {
+    padding: 5px 8px;
+    white-space: nowrap;
+  }
+
+  .lang-switch {
+    flex-shrink: 0;
+    padding: 2px;
+  }
+
+  .lang-btn {
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+
+  .btn-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 560px) {
-  .store-buttons {
+  .store-buttons,
+  .hero-app .isra-quick-nav,
+  .card-actions-stack {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 10px;
+  }
+
+  .card-actions-stack .btn-span-2 {
+    grid-column: auto;
   }
 
   .store-btn {
-    min-height: 56px;
+    min-height: 54px;
   }
 
   .hero-home .btn-row,

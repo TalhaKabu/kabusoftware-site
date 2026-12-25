@@ -57,11 +57,11 @@
             <p class="lead">
               Namaz Vakti, Kur'an-ı Kerim, Hadis ve Kıble Pusulası. Konumunuzu yalnızca cihazınızda işleyen; reklamsız, sade ve çevrimdışı çalışabilen ibadet rehberi.
             </p>
-            <div class="badges">
-              <span class="badge badge-trust">Uygulama İçi %0 Reklam</span>
-              <span class="badge badge-trust">Takip SDK'sı Yok</span>
-              <span class="badge badge-primary">Çevrimdışı Hesaplama</span>
-              <span class="badge"><code>com.kabusoftware.isra</code></span>
+            <div class="app-params">
+              <span class="app-param app-param-trust">Uygulama İçi %0 Reklam</span>
+              <span class="app-param app-param-trust">Takip SDK'sı Yok</span>
+              <span class="app-param app-param-feature">Çevrimdışı Hesaplama</span>
+              <span class="app-param app-param-pkg">com.kabusoftware.isra</span>
             </div>
             <div class="store-buttons" style="margin-top: 18px;">
               <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
@@ -91,11 +91,11 @@
             <p class="lead">
               Prayer Times, Noble Quran, Hadiths &amp; Qibla Compass. An ad-free, privacy-first worship companion that processes your location strictly on-device and works offline.
             </p>
-            <div class="badges">
-              <span class="badge badge-trust">Zero In-App Ads</span>
-              <span class="badge badge-trust">No Tracking SDKs</span>
-              <span class="badge badge-primary">Offline Calculation</span>
-              <span class="badge"><code>com.kabusoftware.isra</code></span>
+            <div class="app-params">
+              <span class="app-param app-param-trust">Zero In-App Ads</span>
+              <span class="app-param app-param-trust">No Tracking SDKs</span>
+              <span class="app-param app-param-feature">Offline Calculation</span>
+              <span class="app-param app-param-pkg">com.kabusoftware.isra</span>
             </div>
             <div class="store-buttons" style="margin-top: 18px;">
               <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
@@ -237,22 +237,28 @@
           </h2>
         </div>
         <div class="carousel-controls">
-          <button type="button" class="carousel-btn" id="shots-prev" aria-label="Previous screenshots">&lsaquo;</button>
-          <button type="button" class="carousel-btn" id="shots-next" aria-label="Next screenshots">&rsaquo;</button>
+          <button type="button" class="carousel-btn" id="shots-prev" aria-label="Previous screenshots">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" class="carousel-btn" id="shots-next" aria-label="Next screenshots">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
         </div>
       </div>
 
+      <div class="screenshots-stage">
       <div class="screenshots-track" id="screenshots-track" role="region" aria-label="App screenshots">
         <figure class="shot-card">
           <button type="button" class="shot-trigger" data-gallery-item data-lightbox-src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" data-caption-tr="Namaz Vakitleri ve Yörünge Sayacı" data-caption-en="Prayer Times &amp; Orbital Countdown">
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" alt="Namaz Vakitleri ve Yörünge Sayacı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">01</span>
             <span data-i18n="tr">Namaz Vakitleri</span>
             <span data-i18n="en">Prayer Times</span>
           </figcaption>
@@ -263,11 +269,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/02-vakit-takvimi.webp" alt="Vakit Takvimi" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">02</span>
             <span data-i18n="tr">Vakit Takvimi</span>
             <span data-i18n="en">Prayer Calendar</span>
           </figcaption>
@@ -278,11 +285,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/03-bildirimler.webp" alt="Bildirim Ayarları" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">03</span>
             <span data-i18n="tr">Bildirim Ayarları</span>
             <span data-i18n="en">Notification Settings</span>
           </figcaption>
@@ -293,11 +301,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/04-widgetlar.webp" alt="Ana Ekran Widget'ları" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">04</span>
             <span data-i18n="tr">Ana Ekran Widget'ları</span>
             <span data-i18n="en">Home Widgets</span>
           </figcaption>
@@ -308,11 +317,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/05-kuran-ana.webp" alt="Kur'an-ı Kerim Ana Ekran" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">05</span>
             <span data-i18n="tr">Kur'an &amp; Hatim</span>
             <span data-i18n="en">Quran &amp; Hatim</span>
           </figcaption>
@@ -323,11 +333,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" alt="Mushaf Sayfa Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">06</span>
             <span data-i18n="tr">Mushaf Okuma</span>
             <span data-i18n="en">Mushaf Reader</span>
           </figcaption>
@@ -338,11 +349,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/07-kuran-tefsir.webp" alt="Kur'an Ayet Tefsiri" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">07</span>
             <span data-i18n="tr">Ayet Tefsiri</span>
             <span data-i18n="en">Verse Tafsir</span>
           </figcaption>
@@ -353,11 +365,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/08-hadisler.webp" alt="Hadis-i Şerifler" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">08</span>
             <span data-i18n="tr">Hadis Arşivi</span>
             <span data-i18n="en">Hadith Archive</span>
           </figcaption>
@@ -368,11 +381,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/09-hadis-detay.webp" alt="Hadis Detay Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">09</span>
             <span data-i18n="tr">Hadis Detayı &amp; Şerh</span>
             <span data-i18n="en">Hadith Detail</span>
           </figcaption>
@@ -383,11 +397,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/10-kible-pusula.webp" alt="Kıble Pusulası" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">10</span>
             <span data-i18n="tr">Kıble Pusulası</span>
             <span data-i18n="en">Qibla Compass</span>
           </figcaption>
@@ -398,11 +413,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/11-kible-harita.webp" alt="Kıble Harita Görünümü" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">11</span>
             <span data-i18n="tr">Kıble Haritası</span>
             <span data-i18n="en">Qibla Map</span>
           </figcaption>
@@ -413,11 +429,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" alt="Yakındaki Camiler" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">12</span>
             <span data-i18n="tr">Yakındaki Camiler</span>
             <span data-i18n="en">Nearby Mosques</span>
           </figcaption>
@@ -428,11 +445,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/13-esmaul-husna.webp" alt="Esmaül Hüsna Listesi" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">13</span>
             <span data-i18n="tr">Esmaül Hüsna</span>
             <span data-i18n="en">99 Names</span>
           </figcaption>
@@ -443,11 +461,12 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/14-esma-zikir.webp" alt="Esmaül Hüsna Zikir Sayacı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">14</span>
             <span data-i18n="tr">Zikir Sayacı</span>
             <span data-i18n="en">Dhikr Counter</span>
           </figcaption>
@@ -458,15 +477,20 @@
             <div class="phone-frame">
               <div class="phone-screen phone-screen-app">
                 <img src="../assets/isra/screenshots/tr/15-ayarlar.webp" alt="Ayarlar Ekranı" loading="lazy" decoding="async">
-                <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
               </div>
             </div>
           </button>
           <figcaption class="shot-caption">
+            <span class="shot-num">15</span>
             <span data-i18n="tr">Ayarlar</span>
             <span data-i18n="en">Settings</span>
           </figcaption>
         </figure>
+      </div>
+      <div class="shots-progress" aria-hidden="true">
+        <div class="shots-progress-fill" id="shots-progress-fill"></div>
+      </div>
       </div>
     </section>
 
@@ -484,9 +508,13 @@
           </h2>
         </div>
         <div class="carousel-controls">
-          <button type="button" class="carousel-btn" id="guide-prev" aria-label="Previous module">&lsaquo;</button>
+          <button type="button" class="carousel-btn" id="guide-prev" aria-label="Previous module">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
           <span class="carousel-counter" id="guide-counter">1 / 8</span>
-          <button type="button" class="carousel-btn" id="guide-next" aria-label="Next module">&rsaquo;</button>
+          <button type="button" class="carousel-btn" id="guide-next" aria-label="Next module">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
         </div>
       </div>
 
@@ -494,29 +522,40 @@
         <div class="guide-toolbar">
           <div class="guide-tabs" role="tablist" aria-label="App modules">
             <button type="button" class="guide-tab" role="tab" aria-selected="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <span data-i18n="tr">1. Vakitler</span><span data-i18n="en">1. Prayer Times</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
               <span data-i18n="tr">2. Bildirim &amp; Widget</span><span data-i18n="en">2. Alerts &amp; Widgets</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
               <span data-i18n="tr">3. Kur'an &amp; Hatim</span><span data-i18n="en">3. Quran &amp; Hatim</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
               <span data-i18n="tr">4. Mushaf &amp; Tefsir</span><span data-i18n="en">4. Mushaf &amp; Tafsir</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
               <span data-i18n="tr">5. Hadisler</span><span data-i18n="en">5. Hadiths</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
               <span data-i18n="tr">6. Kıble</span><span data-i18n="en">6. Qibla</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               <span data-i18n="tr">7. Camiler</span><span data-i18n="en">7. Mosques</span>
             </button>
             <button type="button" class="guide-tab" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
               <span data-i18n="tr">8. Esma &amp; Ayarlar</span><span data-i18n="en">8. 99 Names &amp; Settings</span>
             </button>
+          </div>
+          <div class="guide-progress" aria-hidden="true">
+            <div class="guide-progress-fill" id="guide-progress-fill"></div>
           </div>
         </div>
 
@@ -528,7 +567,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/01-namaz-vakitleri.webp" alt="Namaz Vakitleri" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -580,7 +619,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/03-bildirimler.webp" alt="Bildirim Ayarları" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -632,7 +671,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/05-kuran-ana.webp" alt="Kur'an Ana Sayfa" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -684,7 +723,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/06-kuran-mushaf.webp" alt="Mushaf Sayfa Okuma" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -736,7 +775,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/08-hadisler.webp" alt="Hadis-i Şerifler" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -788,7 +827,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/10-kible-pusula.webp" alt="Kıble Pusulası" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -840,7 +879,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/12-yakindaki-camiler.webp" alt="Yakındaki Camiler" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -892,7 +931,7 @@
                 <div class="phone-frame">
                   <div class="phone-screen phone-screen-app">
                     <img src="../assets/isra/screenshots/tr/14-esma-zikir.webp" alt="Esmaül Hüsna Zikir Sayacı" loading="lazy" decoding="async">
-                    <span class="shot-zoom-hint" aria-hidden="true">+</span>
+                    <span class="shot-zoom-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
                   </div>
                 </div>
               </button>
@@ -1065,6 +1104,10 @@
                 <h3>YouTube <span class="soon-badge">Coming Soon</span></h3>
                 <p>Isra walkthroughs, feature guides, and release showcases coming soon.</p>
               </div>
+              <span class="social-handle">
+                <span data-i18n="tr">Çok yakında yayında</span>
+                <span data-i18n="en">Launching soon</span>
+              </span>
             </div>
           </div>
           <span class="social-arrow" aria-hidden="true">&rarr;</span>
@@ -1078,9 +1121,13 @@
     <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
     <div class="lightbox-dialog">
       <div class="lightbox-stage">
-        <button type="button" class="carousel-btn" data-lb-prev aria-label="Previous screenshot">&lsaquo;</button>
+        <button type="button" class="carousel-btn" data-lb-prev aria-label="Previous screenshot">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
         <img class="lightbox-img" src="" alt="">
-        <button type="button" class="carousel-btn" data-lb-next aria-label="Next screenshot">&rsaquo;</button>
+        <button type="button" class="carousel-btn" data-lb-next aria-label="Next screenshot">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
       <div class="lightbox-meta">
         <span class="lightbox-caption"></span>
