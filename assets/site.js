@@ -113,22 +113,33 @@
     '<path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/>' +
     "</svg>";
 
-  function showAppStoreSoon(appTr, appEn, playUrl) {
+  function showAppStoreSoon(appTr, appEn, playUrl, appKey) {
     var lang = getLang();
-    var igUrl = window.KABU_CONFIG.social.instagram;
+    var isIsra = appKey === "isra";
+    var igUrl = isIsra ? window.KABU_CONFIG.social.instagram : "";
     var appName = lang === "en" ? (appEn || appTr) : appTr;
 
-    var kicker = lang === "en" ? "iOS App Store" : "iOS App Store";
+    var kicker = "iOS App Store";
     var title =
       lang === "en"
         ? appName + " — Coming Soon to App Store!"
         : appName + " — Yakında App Store'da!";
-    var body =
-      lang === "en"
-        ? appName +
-          " is not available on the App Store yet. Our iOS release is on the way — in the meantime, you can download the Android version from Google Play or follow us on Instagram for launch updates."
-        : appName +
-          " şu an App Store'da yer almıyor. iOS sürümü üzerinde çalışmalarımız sürüyor; yakında App Store'da yayında olacak! Bu sürede Android sürümünü Google Play'den indirebilir veya duyurular için Instagram'dan takip edebilirsiniz.";
+    var body;
+    if (isIsra && igUrl) {
+      body =
+        lang === "en"
+          ? appName +
+            " is not available on the App Store yet. Our iOS release is on the way — in the meantime, you can download the Android version from Google Play or follow us on Instagram for launch updates."
+          : appName +
+            " şu an App Store'da yer almıyor. iOS sürümü üzerinde çalışmalarımız sürüyor; yakında App Store'da yayında olacak! Bu sürede Android sürümünü Google Play'den indirebilir veya duyurular için Instagram'dan takip edebilirsiniz.";
+    } else {
+      body =
+        lang === "en"
+          ? appName +
+            " is not available on the App Store yet. Our iOS release is on the way — in the meantime, you can download the Android version from Google Play."
+          : appName +
+            " şu an App Store'da yer almıyor. iOS sürümü üzerinde çalışmalarımız sürüyor; yakında App Store'da yayında olacak! Bu sürede Android sürümünü Google Play'den indirebilirsiniz.";
+    }
 
     var actions = "";
     if (playUrl) {
@@ -228,7 +239,7 @@
         appStoreBtn.getAttribute("data-play-url") ||
         (storeCfg && storeCfg.googlePlay) ||
         "";
-      showAppStoreSoon(appTr, appEn, playUrl);
+      showAppStoreSoon(appTr, appEn, playUrl, appKey);
       return;
     }
 
