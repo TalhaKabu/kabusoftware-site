@@ -4,16 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KabuSoftware — Uygulamalar, Gizlilik ve Destek</title>
-  <meta name="description" content="KabuSoftware resmi uygulama merkezi: Sunnio ve İsra gizlilik politikaları, kullanım koşulları ve kullanıcı desteği.">
-  <link rel="icon" type="image/svg+xml" href="./assets/kabusoftware-logo.svg">
+  <meta name="description" content="KabuSoftware resmi uygulama merkezi: Sunnio ve İsra uygulamaları, Google Play indirme bağlantıları, gizlilik politikaları, kullanım koşulları ve kullanıcı desteği.">
+  <link rel="icon" type="image/png" href="./assets/kabusoftware-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/style.css">
   <script src="./assets/lang.js"></script>
+  <script src="./assets/site.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./">
-        <img class="brand-logo" src="./assets/kabusoftware-logo.svg" alt="KabuSoftware logo" width="34" height="34">
+        <img class="brand-logo" src="./assets/kabusoftware-logo.png" alt="KabuSoftware logo" width="34" height="34">
         <span>KabuSoftware</span>
       </a>
       <div class="header-right">
@@ -36,7 +40,7 @@
   </header>
 
   <main class="container">
-    <section class="hero hero-home">
+    <section class="hero hero-home reveal">
       <div class="hero-studio">
         <div>
           <div data-i18n="tr">
@@ -47,10 +51,10 @@
             <h1 class="hero-title-gradient">KabuSoftware</h1>
             <p class="lead">
               Gizliliğe saygılı, reklamsız ve cihaz odaklı mobil uygulamalar geliştiren bağımsız yazılım stüdyosu.
-              Uygulamalarımıza, şeffaf gizlilik politikalarına ve doğrudan geliştirici desteğine buradan ulaşabilirsiniz.
+              Uygulamalarımıza, mağaza bağlantılarına, şeffaf gizlilik politikalarına ve doğrudan geliştirici desteğine buradan ulaşabilirsiniz.
             </p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="#apps">Uygulamaları İncele &darr;</a>
+              <a class="btn btn-primary" href="#apps">Uygulamaları Keşfet &darr;</a>
               <a class="btn" href="./support/">Destek Merkezi</a>
             </div>
           </div>
@@ -62,21 +66,41 @@
             <h1 class="hero-title-gradient">KabuSoftware</h1>
             <p class="lead">
               An independent software studio crafting privacy-first, ad-free, and on-device mobile applications.
-              Explore our apps, transparent legal policies, and direct developer support in one place.
+              Explore our apps, store downloads, transparent legal policies, and direct developer support in one place.
             </p>
             <div class="btn-row">
               <a class="btn btn-primary" href="#apps">Explore Apps &darr;</a>
               <a class="btn" href="./support/">Support Center</a>
             </div>
           </div>
+
+          <div class="hero-social-row">
+            <span class="hero-social-label">
+              <span data-i18n="tr">Sosyal Medya:</span>
+              <span data-i18n="en">Follow Us:</span>
+            </span>
+            <a class="social-pill" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Instagram</span>
+              <span style="opacity: 0.72;">@israprayertimes</span>
+            </a>
+            <button type="button" class="social-pill" data-social="youtube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+              <span>YouTube</span>
+              <span class="pill-soon">
+                <span data-i18n="tr">Yakında</span>
+                <span data-i18n="en">Soon</span>
+              </span>
+            </button>
+          </div>
         </div>
         <div class="hero-emblem-wrap" aria-hidden="true">
-          <img class="hero-studio-mark" src="./assets/kabusoftware-logo.svg" alt="" width="108" height="108">
+          <img class="hero-studio-mark" src="./assets/kabusoftware-logo.png" alt="" width="116" height="116">
         </div>
       </div>
     </section>
 
-    <section class="pillars-grid" aria-label="Studio principles">
+    <section class="pillars-grid reveal reveal-delay-1" aria-label="Studio principles">
       <div class="pillar-card">
         <span class="pillar-icon" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
@@ -126,6 +150,50 @@
       </div>
     </section>
 
+    <section class="studio-story reveal reveal-delay-2" aria-label="Studio Craft">
+      <div>
+        <span class="section-kicker">
+          <span data-i18n="tr">Stüdyo Yaklaşımı</span>
+          <span data-i18n="en">Studio Craft</span>
+        </span>
+        <div data-i18n="tr">
+          <h2>Sade Tasarım, Güvenilir Mühendislik</h2>
+          <p>
+            Her KabuSoftware uygulaması; gereksiz izinlerden, dikkat dağıtan reklamlardan ve sunucu bağımlılıklarından arındırılmış olarak sıfırdan tasarlanır. İnternet yokken bile çalışan, pil dostu ve uzun ömürlü mobil araçlar üretiyoruz.
+          </p>
+        </div>
+        <div data-i18n="en">
+          <h2>Calm Design, Dependable Engineering</h2>
+          <p>
+            Every KabuSoftware application is crafted from the ground up without intrusive permissions, distracting ads, or unnecessary cloud lock-in — built to run smoothly offline, respect battery life, and stay fast.
+          </p>
+        </div>
+      </div>
+      <div class="studio-stats">
+        <div class="studio-stat">
+          <span class="studio-stat-val">%0</span>
+          <span class="studio-stat-lbl">
+            <span data-i18n="tr">Uygulama İçi Reklam</span>
+            <span data-i18n="en">In-App Ads</span>
+          </span>
+        </div>
+        <div class="studio-stat">
+          <span class="studio-stat-val">100%</span>
+          <span class="studio-stat-lbl">
+            <span data-i18n="tr">Cihaz İçi Gizlilik</span>
+            <span data-i18n="en">On-Device Privacy</span>
+          </span>
+        </div>
+        <div class="studio-stat">
+          <span class="studio-stat-val">Offline</span>
+          <span class="studio-stat-lbl">
+            <span data-i18n="tr">Çevrimdışı Hazır</span>
+            <span data-i18n="en">Offline-Ready</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
     <div class="section-header" id="apps">
       <div>
         <span class="section-kicker">
@@ -139,7 +207,7 @@
       </div>
     </div>
 
-    <div class="apps-grid">
+    <div class="apps-grid reveal reveal-delay-3">
       <article class="bento-app">
         <div>
           <div class="bento-app-top">
@@ -176,6 +244,34 @@
               <span class="badge badge-trust">No Trackers</span>
               <span class="badge">PIN &amp; Biometric Lock</span>
             </div>
+          </div>
+
+          <div class="store-buttons">
+            <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.sunnio" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
+              <span class="store-btn-text">
+                <span class="store-btn-sub">
+                  <span data-i18n="tr">Hemen İndir</span>
+                  <span data-i18n="en">Get it on</span>
+                </span>
+                <span class="store-btn-title">Google Play</span>
+              </span>
+            </a>
+
+            <button type="button" class="store-btn store-btn-soon" data-appstore-soon="Sunnio" data-appstore-soon-en="Sunnio" data-app-key="sunnio" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.sunnio">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
+              <span class="store-btn-text">
+                <span class="store-btn-sub">
+                  <span data-i18n="tr">Yakında</span>
+                  <span data-i18n="en">Coming Soon</span>
+                </span>
+                <span class="store-btn-title">App Store</span>
+              </span>
+              <span class="soon-badge">
+                <span data-i18n="tr">Yakında</span>
+                <span data-i18n="en">Soon</span>
+              </span>
+            </button>
           </div>
         </div>
 
@@ -241,6 +337,34 @@
               <span class="badge">Offline-First</span>
             </div>
           </div>
+
+          <div class="store-buttons">
+            <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
+              <span class="store-btn-text">
+                <span class="store-btn-sub">
+                  <span data-i18n="tr">Hemen İndir</span>
+                  <span data-i18n="en">Get it on</span>
+                </span>
+                <span class="store-btn-title">Google Play</span>
+              </span>
+            </a>
+
+            <button type="button" class="store-btn store-btn-soon" data-appstore-soon="İsra" data-appstore-soon-en="Isra" data-app-key="isra" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
+              <span class="store-btn-text">
+                <span class="store-btn-sub">
+                  <span data-i18n="tr">Yakında</span>
+                  <span data-i18n="en">Coming Soon</span>
+                </span>
+                <span class="store-btn-title">App Store</span>
+              </span>
+              <span class="soon-badge">
+                <span data-i18n="tr">Yakında</span>
+                <span data-i18n="en">Soon</span>
+              </span>
+            </button>
+          </div>
         </div>
 
         <div class="bento-app-footer">
@@ -265,6 +389,62 @@
         </div>
       </article>
     </div>
+
+    <section class="social-section" id="community" aria-labelledby="community-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">
+            <span data-i18n="tr">Topluluk &amp; Güncellemeler</span>
+            <span data-i18n="en">Community &amp; Updates</span>
+          </span>
+          <h2 class="section-title" id="community-heading">
+            <span data-i18n="tr">Bizi Takip Edin</span>
+            <span data-i18n="en">Follow Our Journey</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="social-grid">
+        <a class="social-card" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer">
+          <div class="social-card-left">
+            <span class="social-icon-box social-icon-box-ig" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </span>
+            <div class="social-card-body">
+              <div data-i18n="tr">
+                <h3>Instagram</h3>
+                <p>İsra paylaşımları, yeni sürüm duyuruları ve günlük içerikler için takip edin.</p>
+              </div>
+              <div data-i18n="en">
+                <h3>Instagram</h3>
+                <p>Follow for Isra updates, new release announcements, and daily highlights.</p>
+              </div>
+              <span class="social-handle">@israprayertimes</span>
+            </div>
+          </div>
+          <span class="social-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button type="button" class="social-card" data-social="youtube">
+          <div class="social-card-left">
+            <span class="social-icon-box social-icon-box-yt" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+            </span>
+            <div class="social-card-body">
+              <div data-i18n="tr">
+                <h3>YouTube <span class="soon-badge">Yakında</span></h3>
+                <p>Uygulama tanıtım videoları, kullanım rehberleri ve güncelleme özetleri çok yakında.</p>
+              </div>
+              <div data-i18n="en">
+                <h3>YouTube <span class="soon-badge">Coming Soon</span></h3>
+                <p>App walkthroughs, feature guides, and release showcases coming soon.</p>
+              </div>
+            </div>
+          </div>
+          <span class="social-arrow" aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+    </section>
 
     <section class="support-banner">
       <div class="support-banner-copy">
@@ -294,16 +474,26 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; 2026 KabuSoftware &bull; <a href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a></span>
-      <div class="footer-links">
-        <a href="./sunnio/">Sunnio</a>
-        <a href="./isra/">
-          <span data-i18n="tr">İsra</span>
-          <span data-i18n="en">Isra</span>
-        </a>
-        <a href="./support/">
-          <span data-i18n="tr">Destek</span>
-          <span data-i18n="en">Support</span>
-        </a>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="./sunnio/">Sunnio</a>
+          <a href="./isra/">
+            <span data-i18n="tr">İsra</span>
+            <span data-i18n="en">Isra</span>
+          </a>
+          <a href="./support/">
+            <span data-i18n="tr">Destek</span>
+            <span data-i18n="en">Support</span>
+          </a>
+        </div>
+        <div class="footer-social">
+          <a class="footer-social-btn" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer" aria-label="Instagram @israprayertimes" title="Instagram @israprayertimes">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <button type="button" class="footer-social-btn" data-social="youtube" aria-label="YouTube (Coming Soon)" title="YouTube (Yakında)">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </footer>

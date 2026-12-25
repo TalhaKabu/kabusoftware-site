@@ -6,16 +6,20 @@
   <title>İsra — KabuSoftware</title>
   <meta name="description" content="İsra by KabuSoftware: Namaz Vakti, Kur'an-ı Kerim, Hadis, Kıble, Yakındaki Camiler ve Esmaül Hüsna — Ekran görüntüleri, tanıtım videosu ve kullanım rehberi.">
   <link rel="icon" type="image/png" href="../assets/isra-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
   <link rel="stylesheet" href="../assets/isra.css">
   <script src="../assets/lang.js"></script>
+  <script src="../assets/site.js" defer></script>
   <script src="../assets/isra-media.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="../">
-        <img class="brand-logo" src="../assets/kabusoftware-logo.svg" alt="KabuSoftware logo" width="34" height="34">
+        <img class="brand-logo" src="../assets/kabusoftware-logo.png" alt="KabuSoftware logo" width="34" height="34">
         <span>KabuSoftware</span>
       </a>
       <div class="header-right">
@@ -59,12 +63,25 @@
               <span class="badge badge-primary">Çevrimdışı Hesaplama</span>
               <span class="badge"><code>com.kabusoftware.isra</code></span>
             </div>
-            <div class="btn-row isra-quick-nav">
-              <a class="btn btn-primary btn-playstore" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
-                <span>Google Play'den İndir</span>
+            <div class="store-buttons" style="margin-top: 18px;">
+              <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
+                <span class="store-btn-text">
+                  <span class="store-btn-sub">Hemen İndir</span>
+                  <span class="store-btn-title">Google Play</span>
+                </span>
               </a>
-              <a class="btn" href="#showcase">Tanıtım &amp; Ekranlar</a>
+              <button type="button" class="store-btn store-btn-soon" data-appstore-soon="İsra" data-appstore-soon-en="Isra" data-app-key="isra" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
+                <span class="store-btn-text">
+                  <span class="store-btn-sub">Yakında</span>
+                  <span class="store-btn-title">App Store</span>
+                </span>
+                <span class="soon-badge">Yakında</span>
+              </button>
+            </div>
+            <div class="btn-row isra-quick-nav">
+              <a class="btn btn-primary" href="#showcase">Tanıtım &amp; Ekranlar</a>
               <a class="btn" href="#how-to-use">Nasıl Kullanırız?</a>
               <a class="btn" href="./support/">Destek &amp; SSS</a>
             </div>
@@ -80,12 +97,25 @@
               <span class="badge badge-primary">Offline Calculation</span>
               <span class="badge"><code>com.kabusoftware.isra</code></span>
             </div>
-            <div class="btn-row isra-quick-nav">
-              <a class="btn btn-primary btn-playstore" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
-                <span>Get it on Google Play</span>
+            <div class="store-buttons" style="margin-top: 18px;">
+              <a class="store-btn store-btn-play" href="https://play.google.com/store/apps/details?id=com.kabusoftware.isra" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.302 2.302-8.636-8.634z"/></svg>
+                <span class="store-btn-text">
+                  <span class="store-btn-sub">Get it on</span>
+                  <span class="store-btn-title">Google Play</span>
+                </span>
               </a>
-              <a class="btn" href="#showcase">Promo &amp; Screenshots</a>
+              <button type="button" class="store-btn store-btn-soon" data-appstore-soon="İsra" data-appstore-soon-en="Isra" data-app-key="isra" data-play-url="https://play.google.com/store/apps/details?id=com.kabusoftware.isra">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.82 1.14-1.97 1.01-3.12-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.54 2.88-1.36z"/></svg>
+                <span class="store-btn-text">
+                  <span class="store-btn-sub">Coming Soon</span>
+                  <span class="store-btn-title">App Store</span>
+                </span>
+                <span class="soon-badge">Soon</span>
+              </button>
+            </div>
+            <div class="btn-row isra-quick-nav">
+              <a class="btn btn-primary" href="#showcase">Promo &amp; Screenshots</a>
               <a class="btn" href="#how-to-use">How to Use</a>
               <a class="btn" href="./support/">Support &amp; FAQ</a>
             </div>
@@ -1005,20 +1035,30 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; 2026 KabuSoftware &bull; <a href="mailto:kabusoftware@gmail.com">kabusoftware@gmail.com</a></span>
-      <div class="footer-links">
-        <a href="../">KabuSoftware</a>
-        <a href="./privacy/">
-          <span data-i18n="tr">Gizlilik</span>
-          <span data-i18n="en">Privacy</span>
-        </a>
-        <a href="./terms/">
-          <span data-i18n="tr">Koşullar</span>
-          <span data-i18n="en">Terms</span>
-        </a>
-        <a href="./support/">
-          <span data-i18n="tr">Destek</span>
-          <span data-i18n="en">Support</span>
-        </a>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="../">KabuSoftware</a>
+          <a href="./privacy/">
+            <span data-i18n="tr">Gizlilik</span>
+            <span data-i18n="en">Privacy</span>
+          </a>
+          <a href="./terms/">
+            <span data-i18n="tr">Koşullar</span>
+            <span data-i18n="en">Terms</span>
+          </a>
+          <a href="./support/">
+            <span data-i18n="tr">Destek</span>
+            <span data-i18n="en">Support</span>
+          </a>
+        </div>
+        <div class="footer-social">
+          <a class="footer-social-btn" data-social="instagram" href="https://instagram.com/israprayertimes" target="_blank" rel="noopener noreferrer" aria-label="Instagram @israprayertimes" title="Instagram @israprayertimes">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <button type="button" class="footer-social-btn" data-social="youtube" aria-label="YouTube (Coming Soon)" title="YouTube (Yakında)">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.08 0 12 0 12s0 3.92.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </footer>
