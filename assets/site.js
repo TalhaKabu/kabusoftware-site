@@ -145,10 +145,6 @@
         escapeHtml(igUrl) +
         '" target="_blank" rel="noopener noreferrer">@israprayertimes</a>';
     }
-    actions +=
-      '<button type="button" class="btn" data-kabu-close>' +
-      (lang === "en" ? "Got it" : "Tamam") +
-      "</button>";
 
     openModal({
       iconHtml: APPLE_SVG,
@@ -179,13 +175,9 @@
         '<a class="btn btn-primary" href="' +
         escapeHtml(igUrl) +
         '" target="_blank" rel="noopener noreferrer">' +
-        (lang === "en" ? "Follow on Instagram" : "Instagram'da Takip Et") +
+        (lang === "en" ? "Follow on Instagram (@israprayertimes)" : "Instagram'da Takip Et (@israprayertimes)") +
         "</a>";
     }
-    actions +=
-      '<button type="button" class="btn" data-kabu-close>' +
-      (lang === "en" ? "Close" : "Kapat") +
-      "</button>";
 
     openModal({
       iconHtml: YOUTUBE_SVG,
